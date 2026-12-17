@@ -18,9 +18,16 @@ export interface Artwork {
   featured?: boolean;
   availability?: string;
   size?: { cm: string; in: string };
-  images?: { main?: string; gallery?: string[]; details?: string[] };
+  images?: {
+    main?: string;
+    gallery?: string[];
+    details?: string[];
+    width?: number;
+    height?: number;
+  };
   /** YYYY-MM-DD — when this work was last edited; used for sitemap lastmod */
   updated?: string;
+  previousTitle?: Localised;
   title: Localised;
   medium?: Localised;
   description: Localised;
@@ -52,6 +59,8 @@ const artworkSchema = z.object({
       main: z.string().optional(),
       gallery: z.array(z.string()).optional(),
       details: z.array(z.string()).optional(),
+      width: z.number().int().positive().optional(),
+      height: z.number().int().positive().optional(),
     })
     .optional(),
   // optional YYYY-MM-DD; drives <lastmod> in the sitemap when present
@@ -59,6 +68,7 @@ const artworkSchema = z.object({
     .string()
     .regex(/^\d{4}-\d{2}-\d{2}$/)
     .optional(),
+  previousTitle: localised.optional(),
   title: localised,
   medium: localised.optional(),
   description: localised,
@@ -102,8 +112,15 @@ export function category(id: string): Category {
 
 /** Featured first, then in the order the categories are declared, then by slug. */
 export function itemsSorted(): Artwork[] {
+  const highlights = ["photography-01", "cups-06", "oil-07", "portraits-04"];
+  const rank = (a: Artwork) => {
+    const i = highlights.indexOf(a.slug);
+    return i < 0 ? highlights.length : i;
+  };
   const order = new Map(PUBLIC_CATEGORIES.map((c, i) => [c.id, i]));
   return ITEMS.filter((a) => PUBLIC_CATEGORIES.some((c) => c.id === a.category)).sort((a, b) => {
+    const priority = rank(a) - rank(b);
+    if (priority) return priority;
     const f = Number(!a.featured) - Number(!b.featured);
     if (f) return f;
     const c = (order.get(a.category) ?? 99) - (order.get(b.category) ?? 99);

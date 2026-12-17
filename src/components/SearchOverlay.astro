@@ -13,6 +13,7 @@ const { locale } = Astro.props;
   data-search
   data-open="false"
   aria-hidden="true"
+  inert
 >
   <div
     class="search"
@@ -25,6 +26,10 @@ const { locale } = Astro.props;
       <input
         class="search__input"
         type="search"
+        role="combobox"
+        aria-autocomplete="list"
+        aria-expanded="false"
+        aria-controls="site-search-results"
         data-search-input
         autocomplete="off"
         spellcheck="false"
@@ -40,12 +45,16 @@ const { locale } = Astro.props;
         <Icon name="close" />
       </button>
     </div>
-    <div
-      class="search__results"
-      data-search-results
-      role="listbox"
-      aria-label={tr(locale, "search.open")}
-    ></div>
+    <div class="search__results" data-search-results>
+      <div data-search-message></div>
+      <div
+        id="site-search-results"
+        data-search-options
+        role="listbox"
+        aria-label={tr(locale, "search.open")}
+        hidden
+      ></div>
+    </div>
     <div class="search__foot">
       <span>
         <kbd>↑↓</kbd>
@@ -61,6 +70,7 @@ const { locale } = Astro.props;
       </span>
       <span
         data-search-count
+        role="status"
         style="margin-left:auto"
       ></span>
     </div>
@@ -72,6 +82,8 @@ const { locale } = Astro.props;
   data-lightbox
   data-open="false"
   aria-hidden="true"
+  aria-label={tr(locale, "artwork.zoom")}
+  inert
   role="dialog"
   aria-modal="true"
 >

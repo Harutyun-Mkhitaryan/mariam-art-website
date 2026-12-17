@@ -1,8 +1,7 @@
 ---
 /**
  * Language-aware entry page. A static host cannot negotiate Accept-Language,
- * so the choice is made here: a remembered preference first, then the browser's
- * list, then the default locale. The <meta refresh> and the link list keep it
+ * so the choice is made here: a remembered preference first, then the default locale. The <meta refresh> and the link list keep it
  * working without JavaScript and for crawlers.
  */
 import { BASE, DEFAULT_LOCALE, LOCALES, SITE, absolute, asset, url } from "../lib/config";
@@ -43,7 +42,7 @@ const target = url(DEFAULT_LOCALE);
     />
     <script
       is:inline
-      src={asset("locale-redirect.js")}
+      src={asset("locale-redirect.js?v=5")}
     ></script>
   </head>
   <body>

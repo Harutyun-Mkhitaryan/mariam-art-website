@@ -12,16 +12,23 @@ interface Props {
 const { item, locale, class: cls = "media media--ratio-artwork" } = Astro.props;
 const main = item.images?.main;
 const title = field(item.title, locale);
+const { width, height } = item.images ?? {};
+const aspect = width && height ? `--artwork-aspect: ${width} / ${height}` : undefined;
 ---
 
 {main ? (
-  <div class={cls}>
+  <div
+    class={cls}
+    style={aspect}
+  >
     <img
       class="artwork-image"
       src={asset("artworks/" + main)}
+      srcset={`${asset("artworks/thumbs/360-" + main)} 360w, ${asset("artworks/thumbs/720-" + main)} 720w`}
+      sizes="(max-width: 700px) 44vw, (max-width: 1023px) 29vw, 22vw"
       alt={title}
-      width="1200"
-      height="1600"
+      width={width ?? 1200}
+      height={height ?? 1600}
       loading="lazy"
       decoding="async"
     />

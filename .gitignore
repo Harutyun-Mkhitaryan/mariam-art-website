@@ -9,3 +9,4 @@ shots/
 .dev.vars
 .dev.vars.*
 .wrangler/
+/public/assets/artworks/thumbs/

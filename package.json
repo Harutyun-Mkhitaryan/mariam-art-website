@@ -5,6 +5,7 @@
     "prepare:images": "node scripts/prepare-images.mjs",
     "import:gallery": "node scripts/import-gallery.mjs",
     "import:photography": "node scripts/import-photography.mjs",
+    "predev": "node scripts/prepare-thumbs.mjs",
     "dev": "astro dev",
     "build": "node scripts/prepare-images.mjs && astro build",
     "preview": "astro preview",

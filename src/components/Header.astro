@@ -1,4 +1,5 @@
 ---
+import { url } from "../lib/config";
 import Icon from "./Icon.astro";
 import LangSwitcher from "./LangSwitcher.astro";
 import Logo from "./Logo.astro";
@@ -38,6 +39,13 @@ const { locale, page, parts = [] } = Astro.props;
         >
           <Icon name="search" />
         </button>
+        <a
+          class="icon-btn saved-link"
+          href={url(locale, "gallery") + "?c=saved"}
+          aria-label={tr(locale, "v5.saved")}
+        >
+          <Icon name="heart" />
+        </a>
         <span
           class="utils__divider"
           aria-hidden="true"
@@ -50,6 +58,24 @@ const { locale, page, parts = [] } = Astro.props;
           class="utils__divider"
           aria-hidden="true"
         ></span>
+        <ThemeSwitch locale={locale} />
+      </div>
+      <div class="header__mobile-tools">
+        <button
+          class="icon-btn"
+          type="button"
+          data-search-open
+          aria-label={tr(locale, "search.open")}
+        >
+          <Icon name="search" />
+        </button>
+        <a
+          class="icon-btn saved-link"
+          href={url(locale, "gallery") + "?c=saved"}
+          aria-label={tr(locale, "v5.saved")}
+        >
+          <Icon name="heart" />
+        </a>
         <ThemeSwitch locale={locale} />
       </div>
       <button
@@ -70,6 +96,9 @@ const { locale, page, parts = [] } = Astro.props;
   class="drawer"
   id="drawer"
   data-drawer
+  role="dialog"
+  aria-modal="true"
+  aria-label={tr(locale, "nav.menu")}
   data-open="false"
   aria-hidden="true"
   inert

@@ -8,18 +8,18 @@ const { locale } = Astro.props;
 ---
 
 <button
-  class="theme-switch"
   type="button"
   data-theme-toggle
+  class="icon-btn v-theme"
   aria-label={tr(locale, "nav.toggleTheme")}
   aria-pressed="false"
 >
-  <span class="theme-switch__knob">
-    <span class="theme-switch__moon">
-      <Icon name="moon" />
-    </span>
-    <span class="theme-switch__sun">
-      <Icon name="sun" />
-    </span>
-  </span>
+  <Icon
+    name="sun"
+    class="icon v-sun"
+  />
+  <Icon
+    name="moon"
+    class="icon v-moon"
+  />
 </button>

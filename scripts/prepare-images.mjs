@@ -9,6 +9,7 @@
  * It skips slots whose master already exists, so it is cheap to re-run.
  * Pass --force to redo them.
  */
+import "./prepare-thumbs.mjs";
 import sharp from "sharp";
 import fs from "node:fs/promises";
 import { existsSync } from "node:fs";

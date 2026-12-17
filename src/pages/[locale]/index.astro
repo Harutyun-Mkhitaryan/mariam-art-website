@@ -1,19 +1,20 @@
 ---
 import Base from "../../layouts/Base.astro";
-import Icon from "../../components/Icon.astro";
 import Picture from "../../components/Picture.astro";
+import Icon from "../../components/Icon.astro";
 import WorkCard from "../../components/WorkCard.astro";
-
-import { FORMS, url } from "../../lib/config";
-import { localePaths, tr } from "../../lib/i18n";
-import { featured } from "../../lib/artworks";
+import { FORMS, asset, url } from "../../lib/config";
+import { field, localePaths, tr } from "../../lib/i18n";
+import { itemsSorted, PUBLIC_CATEGORIES } from "../../lib/artworks";
 import { breadcrumbLd } from "../../lib/seo";
-
 export const getStaticPaths = () => localePaths();
-
 const { locale } = Astro.params as { locale: string };
-const works = featured(5);
-const values = [1, 2, 3];
+const all = itemsSorted();
+const works = all.slice(0, 4);
+const categories = PUBLIC_CATEGORIES.map((c) => ({
+  ...c,
+  cover: all.find((w) => w.category === c.id && w.images?.main),
+})).filter((c) => c.cover);
 ---
 
 <Base
@@ -23,180 +24,152 @@ const values = [1, 2, 3];
   description={tr(locale, "home.description")}
   extraLd={[breadcrumbLd([[tr(locale, "nav.home"), url(locale)]])]}
 >
-  <section class="hero">
-    <div class="hero__media">
-      <Picture
-        slot="hero-dark"
-        alt={tr(locale, "home.heroLine1")}
-        sizes="100vw"
-        eager
-        ratio={false}
-      />
-    </div>
-    <div
-      class="hero__scrim"
-      aria-hidden="true"
-    ></div>
-    <div
-      class="hero__rail-scrim"
-      aria-hidden="true"
-    ></div>
-    <span class="side-label side-label--left">{tr(locale, "home.sideLeft")}</span>
-    <span class="side-label side-label--right">{tr(locale, "home.sideRight")}</span>
-    <div class="wrap hero__inner">
-      <div class="hero__content">
-        <p class="eyebrow">{tr(locale, "brand.tagline")}</p>
-        <h1 class="display hero__title">
-          {tr(locale, "home.heroLine1")}
-          <br />
-          {tr(locale, "home.heroLine2")}
-          <br />
-          {tr(locale, "home.heroLine3")}
-        </h1>
-        <hr class="rule rule--gold rule--short mt-lg" />
-        <p class="body-lg mt-md measure-sm">{tr(locale, "home.heroBody")}</p>
-        <a
-          class="btn mt-xl"
-          href={url(locale, "gallery")}
-        >
-          <span>{tr(locale, "home.cta")}</span>
-          <Icon name="arrow-right" />
-        </a>
-      </div>
-      <div class="hero__rail">
-        <p class="quote-sm">
-          {tr(locale, "home.quote1")}
-          <br />
-          {tr(locale, "home.quote2")}
-        </p>
-        <hr
-          class="rule rule--gold mt-sm"
-          style="width:56px"
-        />
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--alt">
+  <section class="studio">
+    <Picture
+      slot="process-3"
+      sizes="(max-width:760px) 100vw, 69vw"
+      eager
+      ratio={false}
+      class="studio-photo"
+    />
     <div class="wrap">
-      <div class="section-head">
-        <h2 class="h2">{tr(locale, "home.worksTitle")}</h2>
-        <span
-          class="section-head__rule"
-          aria-hidden="true"
-        ></span>
-        <p class="label muted">{tr(locale, "home.worksKicker")}</p>
+      <p class="fine">{tr(locale, "v5.studio")}</p>
+      <h1>
+        {tr(locale, "home.heroLine1")} <br />
+        {tr(locale, "home.heroLine2")}
+        <br />
+        <span>{tr(locale, "home.heroLine3")}</span>
+      </h1>
+      <p class="intro">{tr(locale, "v5.intro")}</p>
+      <div class="studio-actions">
         <a
-          class="link"
+          class="btn btn--filled"
           href={url(locale, "gallery")}
         >
-          <span>{tr(locale, "home.worksAction")}</span>
-          <Icon name="arrow-right" />
+          {tr(locale, "v5.all")} <Icon name="arrow-right" />
         </a>
-      </div>
-      <div class="grid grid--feature mt-xl">
-        {works.map((w, i) => (
-          <WorkCard
-            item={w}
-            locale={locale}
-            index={i + 1}
-          />
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split split--wide-media">
-      <div class="reveal">
-        <p class="eyebrow gold">{tr(locale, "home.aboutEyebrow")}</p>
-        <h2 class="h1 mt-md">
-          {tr(locale, "home.aboutTitle1")}
-          <br />
-          {tr(locale, "home.aboutTitle2")}
-        </h2>
-        <p class="body-lg mt-lg measure">{tr(locale, "home.aboutBody")}</p>
-        <p class="script mt-lg">{tr(locale, "about.signature")}</p>
-        <p class="label-sm muted">{tr(locale, "about.signatureSub")}</p>
         <a
-          class="btn mt-lg"
-          href={url(locale, "about")}
+          class="editorial-link"
+          href={url(locale, "contact")}
         >
-          <span>{tr(locale, "home.aboutCta")}</span>
-          <Icon name="arrow-right" />
+          {tr(locale, "home.orderCta")}
         </a>
-      </div>
-      <div class="split__media split__media--bleed reveal">
-        <div class="media media--ratio-4-3">
-          <Picture
-            slot="about-portrait"
-            alt={tr(locale, "about.heading2")}
-            ratio={false}
-            sizes="(min-width:900px) 52vw, 100vw"
-          />
-        </div>
       </div>
     </div>
   </section>
-
-  <section class="banner section--alt">
-    <div class="banner__media">
-      <Picture
-        slot="banner-dark"
-        sizes="60vw"
-        ratio={false}
-      />
+  <section class="wrap selection">
+    <div class="section-head">
+      <h2 class="h2">{tr(locale, "home.worksTitle")}</h2>
+      <a
+        href={url(locale, "gallery")}
+        class="editorial-link"
+        aria-label={tr(locale, "v5.more")}
+      >
+        <span>{tr(locale, "v5.more")}</span> <Icon name="arrow-right" />
+      </a>
+    </div>
+    <div class="v-grid">
+      {works.map((item, i) => (
+        <WorkCard
+          item={item}
+          locale={locale}
+          index={i + 1}
+          variant="below"
+        />
+      ))}
+    </div>
+  </section>
+  <section class="studio-story wrap">
+    <Picture
+      slot="process-4"
+      sizes="(max-width:760px) 95vw, 48vw"
+      ratio={false}
+    />
+    <div>
+      <p class="fine">{tr(locale, "nav.about")}</p>
+      <h2>{tr(locale, "v5.about")}</h2>
+      <p class="body">{tr(locale, "home.aboutBody")}</p>
+      <div class="editorial-signature">Mariam</div>
+      <a
+        class="editorial-link"
+        href={url(locale, "about")}
+      >
+        {tr(locale, "home.aboutCta")} <Icon name="arrow-right" />
+      </a>
+    </div>
+  </section>
+  <section
+    class="editorial-section editorial-discover wrap"
+    aria-labelledby="discover-title"
+  >
+    <div class="editorial-heading">
+      <div>
+        <h2 id="discover-title">{tr(locale, "home.discoverTitle")}</h2>
+        <p>{tr(locale, "home.discoverBody")}</p>
+      </div>
+      <a
+        class="editorial-link"
+        href={url(locale, "gallery")}
+      >
+        {tr(locale, "home.worksAction")} <Icon name="arrow-right" />
+      </a>
     </div>
     <div
-      class="banner__scrim"
-      aria-hidden="true"
-    ></div>
-    <div class="wrap banner__inner">
-      <div class="banner__quote">
-        <div
-          class="banner__bar"
-          aria-hidden="true"
-        ></div>
-        <blockquote>
-          <p class="quote">&ldquo;{tr(locale, "home.bannerQuote")}&rdquo;</p>
-          <footer class="label-sm muted mt-md">{tr(locale, "home.bannerAuthor")}</footer>
-        </blockquote>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap split">
-      <div class="reveal">
-        <p class="eyebrow gold">{tr(locale, "home.valuesKicker")}</p>
-        <h2 class="h2 mt-md">
-          {tr(locale, "home.valuesTitle1")}
-          <br />
-          {tr(locale, "home.valuesTitle2")}
-          <br />
-          {tr(locale, "home.valuesTitle3")}
-        </h2>
-        <p class="body mt-lg measure">{tr(locale, "home.valuesBody")}</p>
+      class="collection-strip"
+      tabindex="0"
+      aria-label={tr(locale, "home.discoverTitle")}
+    >
+      {categories.map((c) => (
         <a
-          class="btn mt-lg"
-          href={url(locale, "gallery")}
+          class="collection-tile"
+          href={`${url(locale, "gallery")}?c=${c.id}`}
         >
-          <span>{tr(locale, "home.valuesCta")}</span>
-          <Icon name="arrow-right" />
-        </a>
-      </div>
-      <div class="grid grid--3">
-        {values.map((i) => (
-          <div class="value-card reveal">
-            <span class="num">{String(i).padStart(2, "0")}</span>
-            <h3 class="h4">{tr(locale, `home.value${i}Title`)}</h3>
-            <p class="body-sm">{tr(locale, `home.value${i}Body`)}</p>
+          <div class="collection-tile__image">
+            <img
+              src={asset("artworks/thumbs/360-" + c.cover!.images!.main)}
+              alt=""
+              width="600"
+              height="800"
+              loading="lazy"
+            />
           </div>
-        ))}
-      </div>
+          <span>
+            {field(c.name, locale)} <Icon name="arrow-right" />
+          </span>
+        </a>
+      ))}
     </div>
   </section>
 
+  <section class="editorial-section editorial-commission wrap">
+    <div>
+      <h2>{tr(locale, "home.commissionTitle")}</h2>
+      <p>{tr(locale, "home.commissionBody")}</p>
+      <a
+        class="editorial-button"
+        href={url(locale, "contact")}
+      >
+        {tr(locale, "home.orderCta")} <Icon name="arrow-right" />
+      </a>
+    </div>
+    <div class="editorial-steps">
+      <div>
+        <Icon name="mail" />
+        <h3>{tr(locale, "home.orderStep1Title")}</h3>
+        <p>{tr(locale, "home.orderStep1Body")}</p>
+      </div>
+      <div>
+        <Icon name="heart" />
+        <h3>{tr(locale, "home.orderStep2Title")}</h3>
+        <p>{tr(locale, "home.orderStep2Body")}</p>
+      </div>
+      <div>
+        <Icon name="check" />
+        <h3>{tr(locale, "home.orderStep3Title")}</h3>
+        <p>{tr(locale, "home.orderStep3Body")}</p>
+      </div>
+    </div>
+  </section>
   <section class="section section--alt section--rule">
     <div class="wrap split">
       <div>
@@ -228,6 +201,7 @@ const values = [1, 2, 3];
           type="checkbox"
           name="botcheck"
           class="form__honey"
+          hidden
           tabindex="-1"
           autocomplete="off"
         />

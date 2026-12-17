@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Drive the built site in a real browser: screenshots per page/theme/viewport,
 plus functional checks for search, theme, filters, drawer and the form."""
-import asyncio, http.server, functools, json, os, socketserver, sys, threading
+import asyncio, http.server, functools, json, os, sys, threading
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIST = os.path.join(ROOT, "dist")
@@ -11,8 +11,15 @@ CFG = json.load(open(os.path.join(ROOT, "site.config.json"), encoding="utf-8"))
 BASE = CFG["site"]["basePath"].rstrip("/")
 
 
+class PreviewServer(http.server.ThreadingHTTPServer):
+    # Gallery thumbnails can arrive in bursts, especially on Windows.
+    request_queue_size = 128
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     """Serves dist/ as if it sat at basePath, the way GitHub Pages does."""
+
+    protocol_version = "HTTP/1.1"
 
     def translate_path(self, path):
         if BASE and (path == BASE or path.startswith(BASE + "/")):
@@ -22,8 +29,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
 def serve():
     handler = functools.partial(Handler, directory=DIST)
-    socketserver.TCPServer.allow_reuse_address = True
-    httpd = socketserver.TCPServer(("127.0.0.1", PORT), handler)
+    httpd = PreviewServer(("127.0.0.1", PORT), handler)
     threading.Thread(target=httpd.serve_forever, daemon=True).start()
     return httpd
 
@@ -35,7 +41,7 @@ async def main():
     problems, log = [], []
 
     async with async_playwright() as pw:
-        exe = next(iter(sorted(__import__("glob").glob("/opt/pw-browsers/chromium*/chrome-linux/chrome"))), "")
+        exe = os.environ.get("CHROMIUM_EXECUTABLE") or next(iter(sorted(__import__("glob").glob("/opt/pw-browsers/chromium*/chrome-linux/chrome"))), "")
         browser = await pw.chromium.launch(executable_path=exe if os.path.exists(exe) else None)
 
         async def new_page(width, height, theme=None):
@@ -53,7 +59,7 @@ async def main():
 
         # ---------------------------------------------------- screenshots
         targets = [("home", "/en/"), ("gallery", "/en/gallery/"),
-                   ("artwork", "/en/gallery/whispers-of-nature/"),
+                   ("artwork", "/en/gallery/botanical-01/"),
                    ("about", "/en/about/"), ("contact", "/en/contact/")]
 
         for theme in ("dark", "light"):
@@ -88,7 +94,7 @@ async def main():
                   ]);
                 }""")
                 await pg.wait_for_timeout(350)
-                await pg.screenshot(path=f"{SHOTS}/{name}-{theme}.png", full_page=True)
+                await pg.screenshot(path=f"{SHOTS}/{name}-{theme}.png", full_page=True, timeout=180_000)
                 await ctx.close()
             log.append(f"desktop {theme}: {len(targets)} shots")
 
@@ -117,7 +123,7 @@ async def main():
               ]);
             }""")
             await pg.wait_for_timeout(300)
-            await pg.screenshot(path=f"{SHOTS}/m-{name}-dark.png", full_page=True)
+            await pg.screenshot(path=f"{SHOTS}/m-{name}-dark.png", full_page=True, timeout=180_000)
             await ctx.close()
         log.append(f"mobile dark: {len(targets)} shots")
 
@@ -143,6 +149,18 @@ async def main():
         if hits == 0:
             problems.append("search returned nothing for 'golden'")
         await pg.screenshot(path=f"{SHOTS}/search-overlay.png")
+
+        # Editing the query must invalidate keyboard selection synchronously.
+        await pg.keyboard.press("ArrowDown")
+        stale = await pg.locator("[data-search-input]").evaluate("""input => {
+            const selected = input.hasAttribute("aria-activedescendant");
+            input.value = "";
+            input.dispatchEvent(new Event("input", { bubbles: true }));
+            return !selected || input.hasAttribute("aria-activedescendant")
+                || input.getAttribute("aria-expanded") !== "false";
+        }""")
+        if stale:
+            problems.append("search selection did not reset after editing")
 
         # typo tolerance
         await pg.fill("[data-search-input]", "botanicl")
@@ -176,15 +194,16 @@ async def main():
 
         # arrow + enter navigates
         await pg.keyboard.press("ArrowDown")
+        destination = await pg.locator('[role="option"][aria-selected="true"]').evaluate("link => link.href")
         await pg.keyboard.press("Enter")
-        await pg.wait_for_load_state("networkidle")
+        await pg.wait_for_url(destination, wait_until="networkidle")
         if "/hy/" not in pg.url:
             problems.append(f"search enter went somewhere odd: {pg.url}")
         log.append(f"search enter → {pg.url.replace(origin, '')}")
 
         # theme toggle persists across navigation
         await pg.goto(origin + "/en/", wait_until="networkidle")
-        await pg.click("[data-theme-toggle]")
+        await pg.click("[data-theme-toggle]:visible")
         await pg.wait_for_timeout(200)
         t1 = await pg.evaluate("document.documentElement.getAttribute('data-theme')")
         await pg.goto(origin + "/en/gallery/", wait_until="networkidle")
@@ -206,6 +225,27 @@ async def main():
         if "c=cups" not in url_now:
             problems.append("gallery filter did not write the URL")
 
+        # Exhibition navigation must stay inside the current filter.
+        await pg.click('[data-mode="show"]')
+        await pg.click('[data-step="1"]')
+        visible_cards = pg.locator("[data-card]:visible")
+        if await visible_cards.count() != 1 or "view=show" not in pg.url:
+            problems.append("exhibition did not switch to a single work")
+        selected = await visible_cards.first.get_attribute("data-slug")
+        await pg.keyboard.press("ArrowLeft")
+        if selected == await visible_cards.first.get_attribute("data-slug"):
+            problems.append("exhibition keyboard navigation did not move")
+        await pg.click('[data-mode="grid"]')
+        await visible_cards.first.locator("[data-save]").click()
+        await pg.click('[data-filter="saved"]')
+        await pg.reload(wait_until="networkidle")
+        if await visible_cards.count() != 1:
+            problems.append("saved works did not persist")
+        await visible_cards.first.locator("[data-save]").click()
+        if not await pg.is_visible("[data-gallery-empty]"):
+            problems.append("empty saved list did not show recovery action")
+        await pg.click('[data-gallery-empty] button')
+        log.append("exhibition navigation and saved works checked")
         await pg.select_option("[data-gallery-sort]", "title")
         await pg.wait_for_timeout(300)
         await pg.click("[data-filter='all']")
@@ -222,12 +262,12 @@ async def main():
             problems.append("deep-linked filter showed nothing")
 
         # contact form validation + subject prefill
-        await pg.goto(origin + "/en/gallery/whispers-of-nature/", wait_until="networkidle")
-        await pg.click("a.btn")
+        await pg.goto(origin + "/en/gallery/botanical-01/", wait_until="networkidle")
+        await pg.click("[data-artwork-inquiry-form]")
         await pg.wait_for_load_state("networkidle")
         subj = await pg.input_value("[data-subject-field]")
         log.append(f"inquiry prefill: {subj!r}")
-        if "Whispers" not in subj:
+        if "Grapes by the Window" not in subj:
             problems.append("inquiry subject was not carried to the contact form")
         await pg.click("[data-form-submit]")
         await pg.wait_for_timeout(300)

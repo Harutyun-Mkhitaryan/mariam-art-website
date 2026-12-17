@@ -13,7 +13,6 @@ const { locale, class: cls = "" } = Astro.props;
 <a
   class:list={["logo", cls]}
   href={url(locale)}
-  aria-label={tr(locale, "a11y.logoHome")}
 >
   <img
     class="logo__branch"
@@ -26,4 +25,5 @@ const { locale, class: cls = "" } = Astro.props;
     <span class="logo__name">{SITE.name}</span>
     <span class="logo__studio">{tr(locale, "brand.studio")}</span>
   </span>
+  <span class="sr-only">{tr(locale,"nav.home")}</span>
 </a>

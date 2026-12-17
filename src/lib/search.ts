@@ -48,6 +48,7 @@ export function buildIndex(locale: string) {
       subtitle: [field(cat.name, locale), a.year].filter(Boolean).join(" · "),
       text: [
         field(a.description, locale),
+        a.previousTitle ? field(a.previousTitle, locale) : "",
         a.medium ? field(a.medium, locale) : "",
         a.size?.cm ?? "",
         a.year ? String(a.year) : "",
@@ -61,7 +62,7 @@ export function buildIndex(locale: string) {
           : []),
       ],
       url: artworkUrl(locale, a.slug),
-      image: a.images?.main ? asset("artworks/" + a.images.main) : "",
+      image: a.images?.main ? asset("artworks/thumbs/360-" + a.images.main) : "",
       weight: a.featured ? 30 : 10,
     });
   }
