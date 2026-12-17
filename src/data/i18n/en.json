@@ -22,16 +22,16 @@
   },
   "brand": {
     "tagline": "Original Art  •  Custom Commissions  •  A More Beautiful Everyday",
-    "studio": "Art Studio",
+    "studio": "Art and inspiration",
     "footerTag": "Art  •  Nature  •  A Kinder Tomorrow",
     "statement": "Hand-painted pieces for a more meaningful, beautiful everyday — where art, nature and life meet."
   },
   "home": {
-    "title": "Mariam-Art — Hand-painted Art Studio",
-    "description": "Explore Mariam’s paintings, drawings, portraits, hand-painted cups and clothing, alongside photographs she has taken.",
-    "heroLine1": "Art",
-    "heroLine2": "in every",
-    "heroLine3": "detail",
+    "title": "Mariam Art — Original Art and Photography",
+    "description": "Explore Mariam’s art studio: hand-painted pieces, photography and personal work. Get to know the artist, browse her collections and ask about a piece.",
+    "heroLine1": "Art lives",
+    "heroLine2": "in the",
+    "heroLine3": "details",
     "heroBody": "Hand-painted pieces for a more meaningful, beautiful everyday — where art, nature and life meet.",
     "cta": "Explore the Collection",
     "quote1": "Small details.",
@@ -43,8 +43,8 @@
     "worksKicker": "Different forms. A shared soul.",
     "worksAction": "View all works",
     "aboutEyebrow": "Artist behind the work",
-    "aboutTitle1": "About",
-    "aboutTitle2": "Mariam-Art",
+    "aboutTitle1": "Every work",
+    "aboutTitle2": "has a story",
     "aboutBody": "I’m Mariam, an artist and photographer. I paint canvases, decorate cups, bags and clothing, make portraits, and take photographs. This portfolio brings together the work and moments I’d like to share.",
     "aboutCta": "Read the full story",
     "bannerQuote": "I paint what moves me — the quiet moments, the natural beauty, and the feeling of home.",
@@ -61,11 +61,24 @@
     "value2Body": "Pigments, papers and textiles chosen for how they age.",
     "value3Title": "Lasting",
     "value3Body": "Made to stay beautiful for decades, not seasons.",
-    "newsKicker": "Stay close to the studio",
-    "newsTitle": "Letters from the studio",
-    "newsBody": "New works, quiet thoughts and studio notes — a few times a year, never more.",
+    "newsKicker": "Stay in touch",
+    "newsTitle": "Notes from Mariam",
+    "newsBody": "New work and occasional news from Mariam Art.",
     "newsPlaceholder": "Your email address",
-    "newsButton": "Subscribe"
+    "newsButton": "Subscribe",
+    "orderCta": "Discuss a commission",
+    "viewWork": "View artwork",
+    "discoverTitle": "Find what speaks to you",
+    "discoverBody": "Different materials and subjects, one creative world.",
+    "selectedIntro": "Works filled with details and stories.",
+    "commissionTitle": "Your idea can become art",
+    "commissionBody": "A portrait, hand-painted piece or another idea — tell me what you would like to create.",
+    "orderStep1Title": "Share your idea",
+    "orderStep1Body": "Tell me what you have in mind and share the details that matter.",
+    "orderStep2Title": "Discuss the details",
+    "orderStep2Body": "We will agree on materials and timing for your individual order in advance.",
+    "orderStep3Title": "Receive your work",
+    "orderStep3Body": "Delivery within Armenia via HayPost. Please get in touch at least two days ahead."
   },
   "gallery": {
     "title": "Gallery — Original Hand-painted Works",
@@ -80,7 +93,7 @@
     "filterAll": "All Works",
     "filterNote": "A more beautiful everyday",
     "sortLabel": "Sort by",
-    "sortFeatured": "Featured",
+    "sortFeatured": "Curated",
     "sortNewest": "Newest",
     "sortTitle": "Title A–Z",
     "counter": "Showing {shown} of {total} works",
@@ -99,7 +112,9 @@
     "available": "Available",
     "sold": "Sold",
     "commission": "Commission only",
-    "inquire": "Inquire about this piece",
+    "inquire": "Ask about this piece",
+    "inquireForm": "Use the contact form",
+    "whatsappInquiry": "Hello! I’d like to know more about “{title}”.",
     "save": "Save",
     "share": "Share",
     "shareOptions": "Other ways to share",
@@ -137,7 +152,7 @@
     "heading2": "the Artist",
     "body": "I’m Mariam, an artist and photographer. I love letting art move beyond the canvas: I paint cups, bags and clothing, make paintings and portraits, and photograph moments I want to remember. Mood, colour and small details matter to me in every piece. Here you can see the different sides of my work — I hope one of them speaks to you.",
     "signature": "Mariam",
-    "signatureSub": "Mariam-Art Studio",
+    "signatureSub": "Mariam Art",
     "quote": "Nature is my greatest source of inspiration. In its textures, contrasts and quiet details, I find endless stories to tell.",
     "quoteAuthor": "— Mariam",
     "processTitle": "My Process",
@@ -159,12 +174,12 @@
   },
   "contact": {
     "title": "Contact — Commissions & Enquiries",
-    "description": "Get in touch about original artwork, custom commissions and collaborations. Studio visits by appointment.",
+    "description": "Get in touch about original works, custom orders and collaborations.",
     "eyebrow": "Let's stay in touch",
     "heading1": "Let's Create",
     "heading2": "Something",
     "heading3": "Beautiful",
-    "body": "Original art, custom commissions, and collaborations — I'd love to hear from you. Share your ideas, questions, or project details, and let's bring something meaningful to life together.",
+    "body": "Have a question about a work or a commission in mind? Tell me about your idea.",
     "script": "Art connects hearts",
     "formTitle": "Send a message",
     "formNote": "Every idea begins with a conversation.",
@@ -191,7 +206,7 @@
     "labelPhone": "Phone",
     "labelStudio": "Studio Location",
     "labelHours": "Working Hours",
-    "followTitle": "Follow the Journey",
+    "followTitle": "Follow the work",
     "followKicker": "More art. More inspiration.",
     "followQuote": "Art is a more beautiful way of being in the world.",
     "instagramNote": "Behind the scenes",
@@ -203,22 +218,23 @@
     "faqKicker": "A few things people often ask",
     "faq": [
       {
-        "q": "Do you take commissions?",
-        "a": "Yes — portraits, botanical pieces and custom sizes. Tell me the space and the feeling you want."
+        "q": "Do you accept custom orders?",
+        "a": "Yes. Share your idea and we will discuss the details of your order."
       },
       {
         "q": "How long does a piece take?",
-        "a": "Between three and eight weeks, depending on size, layering and how long the paint wants to dry."
+        "a": "Timing depends on the material and complexity. Every order is individual, so we agree on the timeframe in advance."
       },
       {
-        "q": "Do you ship internationally?",
-        "a": "Worldwide, insured and tracked. Unframed works travel rolled; smaller pieces ship flat."
+        "q": "How do you ship?",
+        "a": "Orders are shipped within Armenia via HayPost. International shipping is not currently available."
       },
       {
-        "q": "Can I visit the studio?",
-        "a": "By appointment. Write first and we'll find a quiet afternoon."
+        "q": "How far in advance should I order?",
+        "a": "Please get in touch at least two days in advance. More complex work may require additional time."
       }
-    ]
+    ],
+    "whatsappAction": "Message on WhatsApp"
   },
   "search": {
     "open": "Search the site",
@@ -227,6 +243,8 @@
     "empty": "Nothing found for \"{query}\".",
     "emptyHint": "Try a category, a material, or part of a title.",
     "start": "Start typing to search across works and pages.",
+    "unavailable": "Search is unavailable right now.",
+    "retry": "Try again",
     "resultsOne": "1 result",
     "resultsMany": "{n} results",
     "groupWorks": "Works",
@@ -241,8 +259,8 @@
   "footer": {
     "explore": "Explore",
     "collections": "Collections",
-    "studio": "Studio",
-    "copyright": "Mariam-Art Art Studio  © {year}",
+    "studio": "Contact",
+    "copyright": "Mariam Art © {year}",
     "backToTop": "Back to top"
   },
   "a11y": {
@@ -257,5 +275,20 @@
     "body": "The link may be old, or the page may have moved. The gallery is a good place to start again.",
     "cta": "Go to the Gallery",
     "home": "Back home"
+  },
+  "v5": {
+    "studio": "Mariam’s studio",
+    "saved": "Favourites",
+    "save": "Save to favourites",
+    "empty": "Select the heart on a work to save it here.",
+    "show": "Exhibition",
+    "grid": "Grid",
+    "all": "Explore works",
+    "more": "View all",
+    "about": "I’m Mariam",
+    "write": "Get in touch",
+    "top": "Back to top",
+    "intro": "Paintings, hand-painted objects and photographs inspired by nature.",
+    "zoom": "Zoom in or out"
   }
 }

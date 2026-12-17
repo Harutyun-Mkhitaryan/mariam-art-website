@@ -113,7 +113,6 @@
     },
     {
       "id": "bags",
-      "visible": false,
       "name": {
         "en": "Hand-painted Bags",
         "ru": "Расписные сумки",
@@ -132,18 +131,25 @@
       "category": "botanical",
       "images": {
         "main": "botanical-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Խաղողի ողկույզ",
+        "ru": "Виноград у окна",
+        "en": "Grapes by the Window"
+      },
+      "description": {
+        "hy": "Մանուշակագույն խաղողը՝ ոսկեգույն ֆոնի վրա։",
+        "ru": "Тёмно-фиолетовый виноград на золотистом фоне.",
+        "en": "Deep purple grapes against a golden background."
+      },
+      "previousTitle": {
         "en": "Mixed Media 01",
         "ru": "Смешанная техника 01",
         "hy": "Խառը տեխնիկա 01"
-      },
-      "description": {
-        "en": "This original artwork, Mixed Media 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Смешанная техника 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Խառը տեխնիկա 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -151,18 +157,25 @@
       "category": "botanical",
       "images": {
         "main": "botanical-02.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Տոնական եռանկյունի",
+        "ru": "Праздничный треугольник",
+        "en": "A Festive Triangle"
+      },
+      "description": {
+        "hy": "Կարմիր ու սպիտակ մանրամասներ կանաչ եռանկյան մեջ։",
+        "ru": "Красные и белые детали в зелёном треугольнике.",
+        "en": "Red and white details inside a green triangle."
+      },
+      "previousTitle": {
         "en": "Mixed Media 02",
         "ru": "Смешанная техника 02",
         "hy": "Խառը տեխնիկա 02"
-      },
-      "description": {
-        "en": "This original artwork, Mixed Media 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Смешанная техника 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Խառը տեխնիկա 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -170,18 +183,25 @@
       "category": "botanical",
       "images": {
         "main": "botanical-03.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կարմիր ու կապույտ",
+        "ru": "Красное и синее",
+        "en": "Red and Blue"
+      },
+      "description": {
+        "hy": "Փոքրիկ գունավոր պատկեր մուգ կապույտ շրջանակում։",
+        "ru": "Миниатюра в широкой тёмно-синей рамке.",
+        "en": "A miniature in a wide navy frame."
+      },
+      "previousTitle": {
         "en": "Mixed Media 03",
         "ru": "Смешанная техника 03",
         "hy": "Խառը տեխնիկա 03"
-      },
-      "description": {
-        "en": "This original artwork, Mixed Media 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Смешанная техника 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Խառը տեխնիկա 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -190,18 +210,25 @@
       "featured": true,
       "images": {
         "main": "cups-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ոսկե նշան",
+        "ru": "Золотой знак",
+        "en": "Golden Sign"
+      },
+      "description": {
+        "hy": "Ոսկեգույն նուրբ գծեր բաց գույնի բաժակի վրա։",
+        "ru": "Тонкий золотистый рисунок на светлой чашке.",
+        "en": "Fine golden lines on a cream cup."
+      },
+      "previousTitle": {
         "en": "Cup 01",
         "ru": "Чашка 01",
         "hy": "Բաժակ 01"
-      },
-      "description": {
-        "en": "This original artwork, Cup 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -209,18 +236,25 @@
       "category": "cups",
       "images": {
         "main": "cups-02.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կապույտ հյուսք",
+        "ru": "Синяя вязь",
+        "en": "Blue Tracery"
+      },
+      "description": {
+        "hy": "Կապույտ նախշը կրկնվում է ափսեի եզրին։",
+        "ru": "Синий узор повторяется по краю блюдца.",
+        "en": "The blue design echoes around the saucer."
+      },
+      "previousTitle": {
         "en": "Cup 02",
         "ru": "Чашка 02",
         "hy": "Բաժակ 02"
-      },
-      "description": {
-        "en": "This original artwork, Cup 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -228,18 +262,25 @@
       "category": "cups",
       "images": {
         "main": "cups-03.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կապույտ երկնքի տակ",
+        "ru": "Под синим небом",
+        "en": "Under a Blue Sky"
+      },
+      "description": {
+        "hy": "Կանաչ դաշտ ու կարմիր ծաղիկներ կապույտ երկնքի տակ։",
+        "ru": "Зелёное поле и красные цветы на фоне синего неба.",
+        "en": "A green field and red flowers beneath a blue sky."
+      },
+      "previousTitle": {
         "en": "Cup 03",
         "ru": "Чашка 03",
         "hy": "Բաժակ 03"
-      },
-      "description": {
-        "en": "This original artwork, Cup 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -247,18 +288,25 @@
       "category": "cups",
       "images": {
         "main": "cups-04.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մուգ բաժակ",
+        "ru": "Тёмная чашка",
+        "en": "The Dark Cup"
+      },
+      "description": {
+        "hy": "Մուգ բաժակ և գունավոր օղակով սպիտակ ափսե։",
+        "ru": "Тёмная чашка и белое блюдце с цветным кольцом.",
+        "en": "A dark cup paired with a white saucer edged in colour."
+      },
+      "previousTitle": {
         "en": "Cup 04",
         "ru": "Чашка 04",
         "hy": "Բաժակ 04"
-      },
-      "description": {
-        "en": "This original artwork, Cup 04, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 04» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 04» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -266,18 +314,25 @@
       "category": "cups",
       "images": {
         "main": "cups-05.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կարմիր սկզբնատառ",
+        "ru": "Красный инициал",
+        "en": "Scarlet Initial"
+      },
+      "description": {
+        "hy": "Կարմիր զարդատառ և ոսկեգույն ոլորաններ։",
+        "ru": "Красная буквица и золотистые завитки.",
+        "en": "A red ornamental letter and gold scrolls."
+      },
+      "previousTitle": {
         "en": "Cup 05",
         "ru": "Чашка 05",
         "hy": "Բաժակ 05"
-      },
-      "description": {
-        "en": "This original artwork, Cup 05, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 05» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 05» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -285,18 +340,25 @@
       "category": "cups",
       "images": {
         "main": "cups-06.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Թռչնագիր",
+        "ru": "Буква-птица",
+        "en": "Bird Letter"
+      },
+      "description": {
+        "hy": "Թռչնի ուրվագիծը դառնում է գունավոր տառ։",
+        "ru": "Силуэт птицы переходит в цветную буквицу.",
+        "en": "A bird’s silhouette forms a colourful letter."
+      },
+      "previousTitle": {
         "en": "Cup 06",
         "ru": "Чашка 06",
         "hy": "Բաժակ 06"
-      },
-      "description": {
-        "en": "This original artwork, Cup 06, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 06» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 06» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -304,18 +366,25 @@
       "category": "cups",
       "images": {
         "main": "cups-07.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կանաչ աղեղ",
+        "ru": "Зелёная дуга",
+        "en": "Green Arc"
+      },
+      "description": {
+        "hy": "Կանաչ ու ոսկեգույն նախշեր ափսեի եզրերին։",
+        "ru": "Зелёный и золотистый орнамент по краям блюдца.",
+        "en": "Green and gold flourishes at the rim of a saucer."
+      },
+      "previousTitle": {
         "en": "Cup 07",
         "ru": "Чашка 07",
         "hy": "Բաժակ 07"
-      },
-      "description": {
-        "en": "This original artwork, Cup 07, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 07» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 07» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -323,18 +392,25 @@
       "category": "cups",
       "images": {
         "main": "cups-08.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կապույտ օղակ",
+        "ru": "Синее кольцо",
+        "en": "Blue Ring"
+      },
+      "description": {
+        "hy": "Թեքված բաժակի վրա երևում է կապույտ զարդանախշը։",
+        "ru": "Наклонённая чашка открывает кольцо синего орнамента.",
+        "en": "A tilted cup reveals a ring of blue ornament."
+      },
+      "previousTitle": {
         "en": "Cup 08",
         "ru": "Чашка 08",
         "hy": "Բաժակ 08"
-      },
-      "description": {
-        "en": "This original artwork, Cup 08, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 08» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 08» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -342,18 +418,25 @@
       "category": "cups",
       "images": {
         "main": "cups-09.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երկու գիծ",
+        "ru": "Две линии",
+        "en": "Two Lines"
+      },
+      "description": {
+        "hy": "Մանուշակագույն ու կարմիր գծեր սպիտակ մակերեսին։",
+        "ru": "Фиолетовая и красная линии на белой поверхности.",
+        "en": "Violet and scarlet lines on white."
+      },
+      "previousTitle": {
         "en": "Cup 09",
         "ru": "Чашка 09",
         "hy": "Բաժակ 09"
-      },
-      "description": {
-        "en": "This original artwork, Cup 09, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 09» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 09» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -361,18 +444,25 @@
       "category": "cups",
       "images": {
         "main": "cups-10.webp",
-        "details": []
+        "details": [],
+        "width": 1195,
+        "height": 896
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Նախշերի եռապատկեր",
+        "ru": "Триптих узоров",
+        "en": "Three Patterns"
+      },
+      "description": {
+        "hy": "Երեք լուսանկար՝ բաժակների և ափսեի մանրամասներով։",
+        "ru": "Три фотографии с деталями росписи чашек и блюдца.",
+        "en": "Three views of painted cups and a saucer."
+      },
+      "previousTitle": {
         "en": "Cup 10",
         "ru": "Чашка 10",
         "hy": "Բաժակ 10"
-      },
-      "description": {
-        "en": "This original artwork, Cup 10, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 10» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 10» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -380,18 +470,25 @@
       "category": "cups",
       "images": {
         "main": "cups-11.webp",
-        "details": []
+        "details": [],
+        "width": 928,
+        "height": 1152
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ոսկեզօծ եզր",
+        "ru": "Золотистый кант",
+        "en": "Golden Edge"
+      },
+      "description": {
+        "hy": "Տաք լույսն ընդգծում է գունավոր զարդատառը։",
+        "ru": "Тёплый свет подчёркивает изгибы цветной буквицы.",
+        "en": "Warm light picks out the curves of an ornamental letter."
+      },
+      "previousTitle": {
         "en": "Cup 11",
         "ru": "Чашка 11",
         "hy": "Բաժակ 11"
-      },
-      "description": {
-        "en": "This original artwork, Cup 11, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 11» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 11» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -399,18 +496,27 @@
       "category": "cups",
       "images": {
         "main": "cups-12.webp",
-        "details": ["cups-12-detail-1.webp"]
+        "details": [
+          "cups-12-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Թռչունը սպիտակի վրա",
+        "ru": "Птица на белом",
+        "en": "Bird on White"
+      },
+      "description": {
+        "hy": "Բազմագույն թռչնագիր՝ մուգ ֆոնի առջև։",
+        "ru": "Чашка с разноцветной птицей на тёмном фоне.",
+        "en": "A cup with a multicoloured bird against a dark backdrop."
+      },
+      "previousTitle": {
         "en": "Cup 12",
         "ru": "Чашка 12",
         "hy": "Բաժակ 12"
-      },
-      "description": {
-        "en": "This original artwork, Cup 12, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Чашка 12» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բաժակ 12» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -419,18 +525,25 @@
       "featured": true,
       "images": {
         "main": "clothing-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Հայաստան",
+        "ru": "Армения",
+        "en": "Armenia"
+      },
+      "description": {
+        "hy": "Հայերեն գրություն և եռագույն վրձնահարվածներ սպիտակ շապիկին։",
+        "ru": "Армянская надпись и мазки триколора на белой футболке.",
+        "en": "Armenian lettering and tricolour brushstrokes on a white shirt."
+      },
+      "previousTitle": {
         "en": "Clothing 01",
         "ru": "Одежда 01",
         "hy": "Հագուստ 01"
-      },
-      "description": {
-        "en": "This original artwork, Clothing 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Одежда 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Հագուստ 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -438,18 +551,27 @@
       "category": "clothing",
       "images": {
         "main": "clothing-02.webp",
-        "details": ["clothing-02-detail-1.webp"]
+        "details": [
+          "clothing-02-detail-1.webp"
+        ],
+        "width": 1024,
+        "height": 1024
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Գունավոր քաղաք",
+        "ru": "Город в красках",
+        "en": "City in Colour"
+      },
+      "description": {
+        "hy": "Նարնջագույն ու կապույտ պատկեր՝ շապիկի մեջքին։",
+        "ru": "Оранжевые и синие пятна росписи на спине футболки.",
+        "en": "Orange and blue shapes painted across the back of a shirt."
+      },
+      "previousTitle": {
         "en": "Clothing 02",
         "ru": "Одежда 02",
         "hy": "Հագուստ 02"
-      },
-      "description": {
-        "en": "This original artwork, Clothing 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Одежда 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Հագուստ 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -458,18 +580,25 @@
       "featured": true,
       "images": {
         "main": "portraits-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ձեռքը կրծքին",
+        "ru": "Рука у груди",
+        "en": "Hand to Heart"
+      },
+      "description": {
+        "hy": "Երիտասարդի դիմանկար՝ ձեռքը կրծքին։",
+        "ru": "Портрет юноши с рукой у груди.",
+        "en": "Portrait of a young man with a hand to his chest."
+      },
+      "previousTitle": {
         "en": "Portrait 01",
         "ru": "Портрет 01",
         "hy": "Դիմանկար 01"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -477,18 +606,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-02.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երկուսով",
+        "ru": "Вдвоём",
+        "en": "Together"
+      },
+      "description": {
+        "hy": "Երկար մազերով աղջիկը գրկել է փոքրիկին։",
+        "ru": "Девушка с длинными волосами обнимает ребёнка.",
+        "en": "A young woman with long hair holds a child."
+      },
+      "previousTitle": {
         "en": "Portrait 02",
         "ru": "Портрет 02",
         "hy": "Դիմանկար 02"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -496,18 +632,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-03.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երեք դեմք",
+        "ru": "Три лица",
+        "en": "Three Faces"
+      },
+      "description": {
+        "hy": "Խմբային դիմանկար՝ խիտ ստվերներով։",
+        "ru": "Групповой портрет с глубокими тенями.",
+        "en": "A group portrait built up in deep shadows."
+      },
+      "previousTitle": {
         "en": "Portrait 03",
         "ru": "Портрет 03",
         "hy": "Դիմանկար 03"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -515,18 +658,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-04.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Հայացք",
+        "ru": "Взгляд",
+        "en": "Gaze"
+      },
+      "description": {
+        "hy": "Մազերի մի քանի փունջ անցնում է դեմքի վրայով։",
+        "ru": "Несколько прядей пересекают освещённое лицо.",
+        "en": "Loose strands of hair cross a softly lit face."
+      },
+      "previousTitle": {
         "en": "Portrait 04",
         "ru": "Портрет 04",
         "hy": "Դիմանկար 04"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 04, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 04» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 04» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -534,18 +684,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-05.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կիսադեմ",
+        "ru": "Вполоборота",
+        "en": "Half Turn"
+      },
+      "description": {
+        "hy": "Երկար ուղիղ մազերով աղջիկը շրջվել է դեպի լույսը։",
+        "ru": "Девушка с прямыми волосами повернулась к свету.",
+        "en": "A girl with straight hair turns towards the light."
+      },
+      "previousTitle": {
         "en": "Portrait 05",
         "ru": "Портрет 05",
         "hy": "Դիմանկար 05"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 05, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 05» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 05» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -553,18 +710,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-06.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ծիծաղ",
+        "ru": "Смех",
+        "en": "Laughter"
+      },
+      "description": {
+        "hy": "Փոքրիկի ծիծաղը՝ մի քանի թեթև գծով։",
+        "ru": "Лёгкие линии передают смех малыша.",
+        "en": "Light strokes capture a baby’s laughter."
+      },
+      "previousTitle": {
         "en": "Portrait 06",
         "ru": "Портрет 06",
         "hy": "Դիմանկար 06"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 06, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 06» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 06» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -572,18 +736,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-07.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ժպիտ",
+        "ru": "Улыбка",
+        "en": "Smile"
+      },
+      "description": {
+        "hy": "Բաց գույնի գլխարկով փոքրիկի ժպիտը։",
+        "ru": "Улыбка ребёнка в светлой шапочке.",
+        "en": "A smiling child in a pale hat."
+      },
+      "previousTitle": {
         "en": "Portrait 07",
         "ru": "Портрет 07",
         "hy": "Դիմանկար 07"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 07, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 07» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 07» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -591,18 +762,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-08.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Գլխարկի տակ",
+        "ru": "Под полями шляпы",
+        "en": "Under the Brim"
+      },
+      "description": {
+        "hy": "Երեխան ձեռքով բռնել է գլխարկի եզրը։",
+        "ru": "Ребёнок придерживает рукой край шляпы.",
+        "en": "A child holds the brim of a hat."
+      },
+      "previousTitle": {
         "en": "Portrait 08",
         "ru": "Портрет 08",
         "hy": "Դիմանկար 08"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 08, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 08» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 08» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -610,18 +788,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-09.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Գլուխը թեքած",
+        "ru": "Наклон головы",
+        "en": "A Tilt of the Head"
+      },
+      "description": {
+        "hy": "Մանկական դիմանկար՝ գլխի թեթև թեքումով։",
+        "ru": "Нежный портрет ребёнка со слегка склонённой головой.",
+        "en": "A child’s face with the head tilted slightly."
+      },
+      "previousTitle": {
         "en": "Portrait 09",
         "ru": "Портрет 09",
         "hy": "Դիմանկար 09"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 09, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 09» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 09» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -629,18 +814,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-10.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Լայնեզր գլխարկ",
+        "ru": "Широкополая шляпа",
+        "en": "Wide-Brimmed Hat"
+      },
+      "description": {
+        "hy": "Գլխարկի մուգ եզրը շրջանակում է դեմքը։",
+        "ru": "Тёмные поля шляпы обрамляют лицо.",
+        "en": "A broad dark brim frames the face."
+      },
+      "previousTitle": {
         "en": "Portrait 10",
         "ru": "Портрет 10",
         "hy": "Դիմանկար 10"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 10, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 10» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 10» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -648,18 +840,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-11.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Նախշազարդ զգեստ",
+        "ru": "Платье с узором",
+        "en": "Patterned Dress"
+      },
+      "description": {
+        "hy": "Աղջկա գանգուրներն ու զգեստի մանր նախշերը։",
+        "ru": "Детские кудри и мелкий узор платья.",
+        "en": "A girl’s curls and the fine pattern of her dress."
+      },
+      "previousTitle": {
         "en": "Portrait 11",
         "ru": "Портрет 11",
         "hy": "Դիմանկար 11"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 11, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 11» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 11» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -667,18 +866,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-12.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կիսաստվեր",
+        "ru": "Полутень",
+        "en": "Half-Light"
+      },
+      "description": {
+        "hy": "Մթությունից երևում է դեմքի լուսավոր եզրագիծը։",
+        "ru": "Из темноты выступает освещённый профиль.",
+        "en": "Light traces a profile in the darkness."
+      },
+      "previousTitle": {
         "en": "Portrait 12",
         "ru": "Портрет 12",
         "hy": "Դիմանկար 12"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 12, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 12» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 12» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -686,18 +892,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-13.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Նստած փոքրիկը",
+        "ru": "Ребёнок на стуле",
+        "en": "Seated Child"
+      },
+      "description": {
+        "hy": "Նստած երեխայի պատկերը՝ ազատ գծերով։",
+        "ru": "Свободный линейный набросок сидящего ребёнка.",
+        "en": "A loose line study of a seated child."
+      },
+      "previousTitle": {
         "en": "Portrait 13",
         "ru": "Портрет 13",
         "hy": "Դիմանկար 13"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 13, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 13» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 13» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -705,18 +918,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-14.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երկար հյուսքը",
+        "ru": "Длинная коса",
+        "en": "Long Braid"
+      },
+      "description": {
+        "hy": "Պատի ստվերը և ուսին ընկած հյուսքը։",
+        "ru": "Коса на плече и тень на стене за спиной.",
+        "en": "A braid over one shoulder and a shadow on the wall."
+      },
+      "previousTitle": {
         "en": "Portrait 14",
         "ru": "Портрет 14",
         "hy": "Դիմանկար 14"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 14, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 14» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 14» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -724,18 +944,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-15.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Պատուհանի մոտ",
+        "ru": "У окна",
+        "en": "At the Window"
+      },
+      "description": {
+        "hy": "Ձեռքը դեմքին մոտեցրած աղջիկը՝ պատուհանի լույսի տակ։",
+        "ru": "Девушка подняла руку к лицу в свете окна.",
+        "en": "A woman raises a hand to her face in the window light."
+      },
+      "previousTitle": {
         "en": "Portrait 15",
         "ru": "Портрет 15",
         "hy": "Դիմանկար 15"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 15, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 15» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 15» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -743,18 +970,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-16.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Թեքված կերպար",
+        "ru": "Склонённая фигура",
+        "en": "Bowed Figure"
+      },
+      "description": {
+        "hy": "Մուգ մազերն առանձնանում են ուսերի թեթև ուրվագծից։",
+        "ru": "Тёмные волосы контрастируют с тонким контуром плеч.",
+        "en": "Dark hair contrasts with a faint outline of the shoulders."
+      },
+      "previousTitle": {
         "en": "Portrait 16",
         "ru": "Портрет 16",
         "hy": "Դիմանկար 16"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 16, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 16» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 16» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -762,18 +996,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-17.webp",
-        "details": []
+        "details": [],
+        "width": 928,
+        "height": 1152
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ձեռնափայտով մարդը",
+        "ru": "Человек с тростью",
+        "en": "With a Walking Stick"
+      },
+      "description": {
+        "hy": "Կանգնած մարդը հենվել է ձեռնափայտին։",
+        "ru": "Стоящая фигура опирается на трость.",
+        "en": "A standing figure leans on a walking stick."
+      },
+      "previousTitle": {
         "en": "Portrait 17",
         "ru": "Портрет 17",
         "hy": "Դիմանկար 17"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 17, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 17» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 17» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -781,18 +1022,25 @@
       "category": "portraits",
       "images": {
         "main": "portraits-18.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Փակ աչքեր",
+        "ru": "Закрытые глаза",
+        "en": "Closed Eyes"
+      },
+      "description": {
+        "hy": "Դեմքը թեքված է դեպի ձեռքը, աչքերը փակ են։",
+        "ru": "Девушка с закрытыми глазами склонилась к руке.",
+        "en": "A woman rests her face against her hand."
+      },
+      "previousTitle": {
         "en": "Portrait 18",
         "ru": "Портрет 18",
         "hy": "Դիմանկար 18"
-      },
-      "description": {
-        "en": "This original artwork, Portrait 18, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Портрет 18» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Դիմանկար 18» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -801,18 +1049,25 @@
       "featured": true,
       "images": {
         "main": "drawings-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Քարե եկեղեցի",
+        "ru": "Каменная церковь",
+        "en": "Stone Church"
+      },
+      "description": {
+        "hy": "Եկեղեցու գմբեթն ու խաչը ծառերի միջև։",
+        "ru": "Купол и крест церкви среди деревьев.",
+        "en": "A church dome and cross among the trees."
+      },
+      "previousTitle": {
         "en": "Drawing 01",
         "ru": "Рисунок 01",
         "hy": "Նկար 01"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -820,18 +1075,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-02.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կախված հագուստ",
+        "ru": "Вещи на вешалке",
+        "en": "Hanging Clothes"
+      },
+      "description": {
+        "hy": "Հագուստի ծալքերը՝ սենյակի անկյունում։",
+        "ru": "Складки одежды в углу комнаты.",
+        "en": "Folds of clothing in a corner of a room."
+      },
+      "previousTitle": {
         "en": "Drawing 02",
         "ru": "Рисунок 02",
         "hy": "Նկար 02"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -839,18 +1101,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-03.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Դռնանցք",
+        "ru": "Через дверной проём",
+        "en": "Through the Doorway"
+      },
+      "description": {
+        "hy": "Սենյակի խորքը երևում է բաց դռնից։",
+        "ru": "Из дверного проёма видна дальняя часть комнаты.",
+        "en": "An open door frames the far end of a room."
+      },
+      "previousTitle": {
         "en": "Drawing 03",
         "ru": "Рисунок 03",
         "hy": "Նկար 03"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -858,18 +1127,27 @@
       "category": "drawings",
       "images": {
         "main": "drawings-04.webp",
-        "details": ["drawings-04-detail-1.webp"]
+        "details": [
+          "drawings-04-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կլոր ձևեր",
+        "ru": "Округлые формы",
+        "en": "Round Forms"
+      },
+      "description": {
+        "hy": "Կլոր առարկաներն առանձնանում են մուգ շտրիխների ֆոնին։",
+        "ru": "Округлые предметы на фоне плотной штриховки.",
+        "en": "Rounded shapes stand out against dense hatching."
+      },
+      "previousTitle": {
         "en": "Drawing 04",
         "ru": "Рисунок 04",
         "hy": "Նկար 04"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 04, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 04» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 04» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -877,18 +1155,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-05.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Նատյուրմորտ ծալքերով",
+        "ru": "Натюрморт со складками",
+        "en": "Still Life with Folds"
+      },
+      "description": {
+        "hy": "Փոքր պտուղներ՝ կտորի լայն ծալքերի միջև։",
+        "ru": "Небольшие плоды среди широких складок ткани.",
+        "en": "Small fruits nestled in broad folds of fabric."
+      },
+      "previousTitle": {
         "en": "Drawing 05",
         "ru": "Рисунок 05",
         "hy": "Նկար 05"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 05, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 05» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 05» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -896,18 +1181,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-06.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Լույսի քառակուսի",
+        "ru": "Квадрат света",
+        "en": "Square of Light"
+      },
+      "description": {
+        "hy": "Փոքր լուսավոր քառակուսի մուգ սենյակի խորքում։",
+        "ru": "Светлый квадрат в глубине тёмной комнаты.",
+        "en": "A small square of light at the back of a dark room."
+      },
+      "previousTitle": {
         "en": "Drawing 06",
         "ru": "Рисунок 06",
         "hy": "Նկար 06"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 06, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 06» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 06» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -915,18 +1207,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-07.webp",
-        "details": []
+        "details": [],
+        "width": 928,
+        "height": 1152
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երկու պտուղ",
+        "ru": "Два плода",
+        "en": "Two Fruits"
+      },
+      "description": {
+        "hy": "Երկու պտուղ՝ բաց կտորի եզրին։",
+        "ru": "Два плода у края светлой ткани.",
+        "en": "Two fruits by the edge of a pale cloth."
+      },
+      "previousTitle": {
         "en": "Drawing 07",
         "ru": "Рисунок 07",
         "hy": "Նկար 07"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 07, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 07» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 07» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -934,18 +1233,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-08.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Անկյունագիծ",
+        "ru": "Диагональ",
+        "en": "Diagonal"
+      },
+      "description": {
+        "hy": "Շեղ գծի երկայնքով դասավորված փոքր առարկաներ։",
+        "ru": "Ряд небольших предметов вдоль наклонной линии.",
+        "en": "Small objects arranged along a diagonal."
+      },
+      "previousTitle": {
         "en": "Drawing 08",
         "ru": "Рисунок 08",
         "hy": "Նկար 08"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 08, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 08» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 08» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -953,18 +1259,27 @@
       "category": "drawings",
       "images": {
         "main": "drawings-09.webp",
-        "details": ["drawings-09-detail-1.webp"]
+        "details": [
+          "drawings-09-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երեք խնձոր",
+        "ru": "Три яблока",
+        "en": "Three Apples"
+      },
+      "description": {
+        "hy": "Առջևի պտուղը լուսավոր է, մյուսները՝ ստվերում։",
+        "ru": "Переднее яблоко освещено, остальные в тени.",
+        "en": "The front apple catches the light while the others sit in shade."
+      },
+      "previousTitle": {
         "en": "Drawing 09",
         "ru": "Рисунок 09",
         "hy": "Նկար 09"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 09, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 09» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 09» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -972,18 +1287,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-10.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Սեղանիկը",
+        "ru": "Столик",
+        "en": "The Little Table"
+      },
+      "description": {
+        "hy": "Սեղանի իրերն ու բաց պատուհանի շրջանակը։",
+        "ru": "Предметы на столике и рама открытого окна.",
+        "en": "Objects on a small table by an open window."
+      },
+      "previousTitle": {
         "en": "Drawing 10",
         "ru": "Рисунок 10",
         "hy": "Նկար 10"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 10, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 10» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 10» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -991,18 +1313,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-11.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Հարթություններ",
+        "ru": "Плоскости",
+        "en": "Planes"
+      },
+      "description": {
+        "hy": "Լույսի ուղղանկյուններ և հատակին ընկնող ստվեր։",
+        "ru": "Прямоугольники света и тень на полу.",
+        "en": "Rectangles of light and a shadow on the floor."
+      },
+      "previousTitle": {
         "en": "Drawing 11",
         "ru": "Рисунок 11",
         "hy": "Նկար 11"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 11, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 11» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 11» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1010,18 +1339,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-12.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Դանակ ու մրգեր",
+        "ru": "Нож и фрукты",
+        "en": "Fruit and Knife"
+      },
+      "description": {
+        "hy": "Երկու մրգի հետևից բարձրանում է դանակի կոթը։",
+        "ru": "За двумя плодами видна наклонная рукоять ножа.",
+        "en": "A knife handle rises behind two fruits."
+      },
+      "previousTitle": {
         "en": "Drawing 12",
         "ru": "Рисунок 12",
         "hy": "Նկար 12"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 12, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 12» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 12» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1029,18 +1365,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-13.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Ճեղքից ներս",
+        "ru": "Через щель",
+        "en": "A Glimpse Inside"
+      },
+      "description": {
+        "hy": "Մութ եզրից դեպի սենյակի բաց խորքը։",
+        "ru": "От тёмного края проёма к светлой глубине комнаты.",
+        "en": "A dark edge leads the eye into a brighter room."
+      },
+      "previousTitle": {
         "en": "Drawing 13",
         "ru": "Рисунок 13",
         "hy": "Նկար 13"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 13, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 13» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 13» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1048,18 +1391,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-14.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Վերարկուի ծալքերը",
+        "ru": "Складки пальто",
+        "en": "Folds of a Coat"
+      },
+      "description": {
+        "hy": "Կախված մուգ հագուստը և կողքի աթոռը։",
+        "ru": "Тяжёлые складки висящей одежды рядом со стулом.",
+        "en": "Heavy folds of hanging fabric beside a chair."
+      },
+      "previousTitle": {
         "en": "Drawing 14",
         "ru": "Рисунок 14",
         "hy": "Նկար 14"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 14, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 14» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 14» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1067,18 +1417,27 @@
       "category": "drawings",
       "images": {
         "main": "drawings-15.webp",
-        "details": ["drawings-15-detail-1.webp"]
+        "details": [
+          "drawings-15-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Երկար ստվեր",
+        "ru": "Длинная тень",
+        "en": "Long Shadow"
+      },
+      "description": {
+        "hy": "Ցածր սեղանիկի կողքով ձգվող ստվեր։",
+        "ru": "Длинная тень проходит мимо низкого столика.",
+        "en": "A long shadow stretches past a low table."
+      },
+      "previousTitle": {
         "en": "Drawing 15",
         "ru": "Рисунок 15",
         "hy": "Նկար 15"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 15, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 15» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 15» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1086,18 +1445,27 @@
       "category": "drawings",
       "images": {
         "main": "drawings-16.webp",
-        "details": ["drawings-16-detail-1.webp"]
+        "details": [
+          "drawings-16-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մահճակալի մոտ",
+        "ru": "У кровати",
+        "en": "By the Bed"
+      },
+      "description": {
+        "hy": "Նեղ անցում պատի և մահճակալի միջև։",
+        "ru": "Узкий проход между стеной и кроватью.",
+        "en": "A narrow passage between a wall and a bed."
+      },
+      "previousTitle": {
         "en": "Drawing 16",
         "ru": "Рисунок 16",
         "hy": "Նկար 16"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 16, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 16» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 16» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1105,18 +1473,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-17.webp",
-        "details": []
+        "details": [],
+        "width": 928,
+        "height": 1152
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Դատարկ սենյակ",
+        "ru": "Пустая комната",
+        "en": "Empty Room"
+      },
+      "description": {
+        "hy": "Հատակի գծերը տանում են դեպի հեռավոր պատը։",
+        "ru": "Линии пола ведут к дальней стене.",
+        "en": "Floor lines recede towards the far wall."
+      },
+      "previousTitle": {
         "en": "Drawing 17",
         "ru": "Рисунок 17",
         "hy": "Նկար 17"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 17, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 17» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 17» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1124,18 +1499,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-18.webp",
-        "details": []
+        "details": [],
+        "width": 1024,
+        "height": 1024
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Շրջանակի մեջ",
+        "ru": "Внутри рамы",
+        "en": "Within the Frame"
+      },
+      "description": {
+        "hy": "Ուղղահայաց գծերի միջև բացվող մուգ խորք։",
+        "ru": "Тёмный проём между вертикальными линиями.",
+        "en": "A dark opening between vertical lines."
+      },
+      "previousTitle": {
         "en": "Drawing 18",
         "ru": "Рисунок 18",
         "hy": "Նկար 18"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 18, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 18» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 18» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1143,18 +1525,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-19.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Դատարկ մոլբերտ",
+        "ru": "Пустой мольберт",
+        "en": "Empty Easel"
+      },
+      "description": {
+        "hy": "Մոլբերտի թեք ոտքերը և հատակի գծերը։",
+        "ru": "Наклонные ножки мольберта и линии пола.",
+        "en": "The sloping legs of an easel meet the lines of the floor."
+      },
+      "previousTitle": {
         "en": "Drawing 19",
         "ru": "Рисунок 19",
         "hy": "Նկար 19"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 19, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 19» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 19» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1162,18 +1551,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-20.webp",
-        "details": []
+        "details": [],
+        "width": 928,
+        "height": 1152
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Վարագույրի հետևում",
+        "ru": "За занавеской",
+        "en": "Behind the Curtain"
+      },
+      "description": {
+        "hy": "Կտորի լայն ծալքի հետևում երևում է աթոռը։",
+        "ru": "Стул виднеется за широкой складкой ткани.",
+        "en": "A chair peeks out from behind a fold of cloth."
+      },
+      "previousTitle": {
         "en": "Drawing 20",
         "ru": "Рисунок 20",
         "hy": "Նկար 20"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 20, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 20» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 20» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1181,18 +1577,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-21.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Սենյակի անկյունը",
+        "ru": "Угол комнаты",
+        "en": "Room Corner"
+      },
+      "description": {
+        "hy": "Կահույքի ուրվագծերը միանում են պատի անկյունում։",
+        "ru": "Линии мебели сходятся в углу комнаты.",
+        "en": "Furniture outlines converge in a corner."
+      },
+      "previousTitle": {
         "en": "Drawing 21",
         "ru": "Рисунок 21",
         "hy": "Նկար 21"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 21, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 21» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 21» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1200,18 +1603,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-22.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Իրեր սեղանին",
+        "ru": "Предметы на столе",
+        "en": "On the Table"
+      },
+      "description": {
+        "hy": "Կլոր անոթներ և փոքր իրեր՝ կողք կողքի։",
+        "ru": "Сосуды и небольшие предметы собраны в плотную группу.",
+        "en": "Round vessels clustered with small objects."
+      },
+      "previousTitle": {
         "en": "Drawing 22",
         "ru": "Рисунок 22",
         "hy": "Նկար 22"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 22, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 22» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 22» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1219,18 +1629,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-23.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Աթոռ ու մոլբերտ",
+        "ru": "Стул и мольберт",
+        "en": "Chair and Easel"
+      },
+      "description": {
+        "hy": "Մոլբերտը թեքված է դեպի սենյակի դատարկ մասը։",
+        "ru": "Мольберт наклонён в сторону свободного пространства.",
+        "en": "An easel leans into the open space of the room."
+      },
+      "previousTitle": {
         "en": "Drawing 23",
         "ru": "Рисунок 23",
         "hy": "Նկար 23"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 23, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 23» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 23» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1238,18 +1655,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-24.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Լայն թասը",
+        "ru": "Широкая чаша",
+        "en": "Wide Bowl"
+      },
+      "description": {
+        "hy": "Սեղանի եզրին՝ մեծ թաս և փոքր անոթ։",
+        "ru": "Большая чаша и маленький сосуд на краю стола.",
+        "en": "A broad bowl and a smaller vessel on a table edge."
+      },
+      "previousTitle": {
         "en": "Drawing 24",
         "ru": "Рисунок 24",
         "hy": "Նկար 24"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 24, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 24» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 24» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1257,18 +1681,27 @@
       "category": "drawings",
       "images": {
         "main": "drawings-25.webp",
-        "details": ["drawings-25-detail-1.webp"]
+        "details": [
+          "drawings-25-detail-1.webp"
+        ],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Բաց պահարան",
+        "ru": "Открытый шкаф",
+        "en": "Open Wardrobe"
+      },
+      "description": {
+        "hy": "Կիսաբաց դռան հետևում կախված հագուստ։",
+        "ru": "За приоткрытой дверцей видна одежда.",
+        "en": "Clothes hang behind a half-open door."
+      },
+      "previousTitle": {
         "en": "Drawing 25",
         "ru": "Рисунок 25",
         "hy": "Նկար 25"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 25, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 25» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 25» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1276,18 +1709,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-26.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մեկ հողաթափ",
+        "ru": "Одна тапочка",
+        "en": "A Single Slipper"
+      },
+      "description": {
+        "hy": "Թեթև գծերով պատկերված բաց հողաթափ։",
+        "ru": "Тонкий контур открытой домашней тапочки.",
+        "en": "A simple slipper drawn in light outlines."
+      },
+      "previousTitle": {
         "en": "Drawing 26",
         "ru": "Рисунок 26",
         "hy": "Նկար 26"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 26, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 26» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 26» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1295,18 +1735,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-27.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Զույգ կոշիկ",
+        "ru": "Пара обуви",
+        "en": "A Pair of Shoes"
+      },
+      "description": {
+        "hy": "Երկու կոշիկ՝ կողքից և ներբանի կողմից։",
+        "ru": "Пара обуви сбоку и со стороны подошвы.",
+        "en": "A side view of one shoe and the sole of the other."
+      },
+      "previousTitle": {
         "en": "Drawing 27",
         "ru": "Рисунок 27",
         "hy": "Նկար 27"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 27, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 27» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 27» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1314,18 +1761,25 @@
       "category": "drawings",
       "images": {
         "main": "drawings-28.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Էտյուդների պատ",
+        "ru": "Стена этюдов",
+        "en": "Wall of Studies"
+      },
+      "description": {
+        "hy": "Մի պատի վրա հավաքված դիմանկարներ և էսքիզներ։",
+        "ru": "Портреты, натюрморты и наброски на одной стене.",
+        "en": "Portraits, still lifes and sketches grouped on a wall."
+      },
+      "previousTitle": {
         "en": "Drawing 28",
         "ru": "Рисунок 28",
         "hy": "Նկար 28"
-      },
-      "description": {
-        "en": "This original artwork, Drawing 28, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Рисунок 28» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Նկար 28» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1333,18 +1787,25 @@
       "category": "landscapes",
       "images": {
         "main": "landscapes-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Բլուրների գույները",
+        "ru": "Краски холмов",
+        "en": "Hills in Colour"
+      },
+      "description": {
+        "hy": "Կանաչ ու դեղին լանջեր՝ բաց կապույտ երկնքի տակ։",
+        "ru": "Зелёные и жёлтые склоны под светло-голубым небом.",
+        "en": "Green and yellow slopes beneath a pale blue sky."
+      },
+      "previousTitle": {
         "en": "Landscape 01",
         "ru": "Пейзаж 01",
         "hy": "Բնանկար 01"
-      },
-      "description": {
-        "en": "This original artwork, Landscape 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Пейзаж 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բնանկար 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1352,18 +1813,25 @@
       "category": "landscapes",
       "images": {
         "main": "landscapes-02.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Լուսավոր պատը",
+        "ru": "Светлая стена",
+        "en": "The Pale Wall"
+      },
+      "description": {
+        "hy": "Սեղանի բարակ ոտքերն ու պատի նախշերը։",
+        "ru": "Тонкие ножки стола на фоне узорчатой стены.",
+        "en": "Slender table legs against a patterned wall."
+      },
+      "previousTitle": {
         "en": "Landscape 02",
         "ru": "Пейзаж 02",
         "hy": "Բնանկար 02"
-      },
-      "description": {
-        "en": "This original artwork, Landscape 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Пейзаж 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բնանկար 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1371,18 +1839,25 @@
       "category": "landscapes",
       "images": {
         "main": "landscapes-03.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Տանիքներից վեր",
+        "ru": "Над крышами",
+        "en": "Above the Rooftops"
+      },
+      "description": {
+        "hy": "Տների տանիքներից վեր խոյանում է սրածայր գմբեթը։",
+        "ru": "Остроконечный купол возвышается над крышами.",
+        "en": "A pointed dome rises above the rooftops."
+      },
+      "previousTitle": {
         "en": "Landscape 03",
         "ru": "Пейзаж 03",
         "hy": "Բնանկար 03"
-      },
-      "description": {
-        "en": "This original artwork, Landscape 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Пейзаж 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Բնանկար 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1391,18 +1866,25 @@
       "featured": true,
       "images": {
         "main": "oil-01.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Գունավոր սենյակ",
+        "ru": "Цветная комната",
+        "en": "Room in Colour"
+      },
+      "description": {
+        "hy": "Կանաչ ու կարմիր ուղղանկյուններ սենյակի խորքում։",
+        "ru": "Красные и зелёные прямоугольники в глубине интерьера.",
+        "en": "Green and red rectangles within a dim interior."
+      },
+      "previousTitle": {
         "en": "Painting 01",
         "ru": "Работа 01",
         "hy": "Գեղանկար 01"
-      },
-      "description": {
-        "en": "This original artwork, Painting 01, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 01» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 01» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1410,18 +1892,25 @@
       "category": "oil",
       "images": {
         "main": "oil-02.webp",
-        "details": []
+        "details": [],
+        "width": 896,
+        "height": 1200
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մուգ դուռ",
+        "ru": "Тёмная дверь",
+        "en": "Dark Door"
+      },
+      "description": {
+        "hy": "Կապտականաչ պատի վրա նեղ լուսավոր գիծ։",
+        "ru": "Узкая полоса света на сине-зелёной стене.",
+        "en": "A narrow line of light against a blue-green wall."
+      },
+      "previousTitle": {
         "en": "Painting 02",
         "ru": "Работа 02",
         "hy": "Գեղանկար 02"
-      },
-      "description": {
-        "en": "This original artwork, Painting 02, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 02» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 02» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1429,18 +1918,25 @@
       "category": "oil",
       "images": {
         "main": "oil-03.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մայրամուտ ջրի վրա",
+        "ru": "Закат над водой",
+        "en": "Sunset on Water"
+      },
+      "description": {
+        "hy": "Ամպի տակից արևի լույսն ընկնում է ջրին։",
+        "ru": "Из-под облака солнце бросает на воду яркую дорожку.",
+        "en": "Sunlight spills from beneath a cloud onto the water."
+      },
+      "previousTitle": {
         "en": "Painting 03",
         "ru": "Работа 03",
         "hy": "Գեղանկար 03"
-      },
-      "description": {
-        "en": "This original artwork, Painting 03, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 03» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 03» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1448,18 +1944,25 @@
       "category": "oil",
       "images": {
         "main": "oil-04.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Մթնշաղ",
+        "ru": "Сумерки",
+        "en": "Twilight"
+      },
+      "description": {
+        "hy": "Մուգ ծառերի միջև բացվում է երկնքի մի փոքր հատված։",
+        "ru": "Между тёмными деревьями виден просвет неба.",
+        "en": "A patch of sky between dark trees."
+      },
+      "previousTitle": {
         "en": "Painting 04",
         "ru": "Работа 04",
         "hy": "Գեղանկար 04"
-      },
-      "description": {
-        "en": "This original artwork, Painting 04, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 04» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 04» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1467,18 +1970,25 @@
       "category": "oil",
       "images": {
         "main": "oil-05.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Գլխարկ",
+        "ru": "Шляпа",
+        "en": "Hat"
+      },
+      "description": {
+        "hy": "Կապտամոխրագույն գլխարկ տաք շագանակագույն ֆոնին։",
+        "ru": "Серо-синяя шляпа на тёплом коричневом фоне.",
+        "en": "A blue-grey hat against warm brown."
+      },
+      "previousTitle": {
         "en": "Painting 05",
         "ru": "Работа 05",
         "hy": "Գեղանկար 05"
-      },
-      "description": {
-        "en": "This original artwork, Painting 05, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 05» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 05» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1486,18 +1996,25 @@
       "category": "oil",
       "images": {
         "main": "oil-06.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Լեռների գրկում",
+        "ru": "В объятиях гор",
+        "en": "Among Mountains"
+      },
+      "description": {
+        "hy": "Վարդագույն գագաթներ մուգ կանաչ լանջերի վերևում։",
+        "ru": "Розовые вершины поднимаются над тёмной зеленью склонов.",
+        "en": "Pink peaks rise above dark green slopes."
+      },
+      "previousTitle": {
         "en": "Painting 06",
         "ru": "Работа 06",
         "hy": "Գեղանկար 06"
-      },
-      "description": {
-        "en": "This original artwork, Painting 06, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 06» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 06» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1505,18 +2022,25 @@
       "category": "oil",
       "images": {
         "main": "oil-07.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Անտառի լռությունը",
+        "ru": "Тишина леса",
+        "en": "Forest Silence"
+      },
+      "description": {
+        "hy": "Ծառի մուգ բնի շուրջ լույսը թափանցում է կանաչ սաղարթի միջով։",
+        "ru": "Вокруг тёмного ствола сквозь листву пробивается свет.",
+        "en": "Light filters through green leaves around a dark trunk."
+      },
+      "previousTitle": {
         "en": "Painting 07",
         "ru": "Работа 07",
         "hy": "Գեղանկար 07"
-      },
-      "description": {
-        "en": "This original artwork, Painting 07, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 07» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 07» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
@@ -1524,54 +2048,103 @@
       "category": "oil",
       "images": {
         "main": "oil-08.webp",
-        "details": []
+        "details": [],
+        "width": 1792,
+        "height": 2400
       },
-      "updated": "2026-10-29",
+      "updated": "2026-12-17",
       "title": {
+        "hy": "Կակաչներ",
+        "ru": "Тюльпаны",
+        "en": "Tulips"
+      },
+      "description": {
+        "hy": "Նարնջագույն ծաղիկներ կանաչ երկար տերևների միջև։",
+        "ru": "Оранжевые цветы среди длинных зелёных листьев.",
+        "en": "Orange blooms among long green leaves."
+      },
+      "previousTitle": {
         "en": "Painting 08",
         "ru": "Работа 08",
         "hy": "Գեղանկար 08"
-      },
-      "description": {
-        "en": "This original artwork, Painting 08, is presented in the Mariam-Art portfolio gallery.",
-        "ru": "Работа «Работа 08» входит в онлайн-галерею портфолио Mariam-Art.",
-        "hy": "«Գեղանկար 08» աշխատանքը ներկայացված է Mariam-Art պորտֆոլիոյի առցանց պատկերասրահում։"
       }
     },
     {
       "slug": "photography-01",
       "category": "photography",
-      "images": { "main": "photography-01.webp", "details": [] },
-      "updated": "2026-11-05",
-      "title": { "en": "Photo 01", "ru": "Фотография 01", "hy": "Լուսանկար 01" },
+      "images": {
+        "main": "photography-01.webp",
+        "details": [],
+        "width": 1800,
+        "height": 1350
+      },
+      "updated": "2026-12-17",
+      "title": {
+        "hy": "Լույսը պատուհանից",
+        "ru": "Свет из окна",
+        "en": "Window Light"
+      },
       "description": {
-        "en": "A photograph by Mariam, presented in the Mariam-Art portfolio.",
-        "ru": "Фотография Мариам в портфолио Mariam-Art.",
-        "hy": "Մարիամի լուսանկարը՝ Mariam-Art պորտֆոլիոյում։"
+        "en": "Fruit and small gourds rest on patterned fabric in a patch of sunlight beside an old wooden window.",
+        "ru": "Фрукты и небольшие тыквы лежат на узорной ткани в полосе солнечного света у старого деревянного окна.",
+        "hy": "Հին փայտե պատուհանի կողքին արևի լույսն ընկել է նախշավոր կտորի վրա դրված մրգերի ու փոքրիկ դդումների վրա։"
+      },
+      "previousTitle": {
+        "en": "Photo 01",
+        "ru": "Фотография 01",
+        "hy": "Լուսանկար 01"
       }
     },
     {
       "slug": "photography-02",
       "category": "photography",
-      "images": { "main": "photography-02.webp", "details": [] },
-      "updated": "2026-11-05",
-      "title": { "en": "Photo 02", "ru": "Фотография 02", "hy": "Լուսանկար 02" },
+      "images": {
+        "main": "photography-02.webp",
+        "details": [],
+        "width": 1536,
+        "height": 2048
+      },
+      "updated": "2026-12-17",
+      "title": {
+        "hy": "Հին դուռը",
+        "ru": "Старая дверь",
+        "en": "The Old Door"
+      },
       "description": {
-        "en": "A photograph by Mariam, presented in the Mariam-Art portfolio.",
-        "ru": "Фотография Мариам в портфолио Mariam-Art.",
-        "hy": "Մարիամի լուսանկարը՝ Mariam-Art պորտֆոլիոյում։"
+        "en": "Sunlight filtered through leaves falls across the weathered doorway and stone step of a building.",
+        "ru": "Солнечные пятна от листвы ложатся на потёртую дверь и каменную ступень у входа в здание.",
+        "hy": "Տերևների միջով անցնող արևի լույսն ընկնում է հին դռան, պատի և քարե աստիճանի վրա։"
+      },
+      "previousTitle": {
+        "en": "Photo 02",
+        "ru": "Фотография 02",
+        "hy": "Լուսանկար 02"
       }
     },
     {
       "slug": "photography-03",
       "category": "photography",
-      "images": { "main": "photography-03.webp", "details": [] },
-      "updated": "2026-11-05",
-      "title": { "en": "Photo 03", "ru": "Фотография 03", "hy": "Լուսանկար 03" },
+      "images": {
+        "main": "photography-03.webp",
+        "details": [],
+        "width": 960,
+        "height": 720
+      },
+      "updated": "2026-12-17",
+      "title": {
+        "hy": "Ոսկե դաշտ",
+        "ru": "Золотое поле",
+        "en": "Golden Field"
+      },
       "description": {
-        "en": "A photograph by Mariam, presented in the Mariam-Art portfolio.",
-        "ru": "Фотография Мариам в портфолио Mariam-Art.",
-        "hy": "Մարիամի լուսանկարը՝ Mariam-Art պորտֆոլիոյում։"
+        "en": "Dry golden grass and rocks fill the foreground, with rolling hills stretching under a clear blue sky.",
+        "ru": "На переднем плане сухая золотистая трава и камни, а вдали под ясным небом тянутся холмы.",
+        "hy": "Առաջին պլանում չոր, ոսկեգույն խոտ ու քարեր են, իսկ հեռվում պարզ երկնքի տակ ձգվում են բլուրները։"
+      },
+      "previousTitle": {
+        "en": "Photo 03",
+        "ru": "Фотография 03",
+        "hy": "Լուսանկար 03"
       }
     },
     {
@@ -1586,14 +2159,47 @@
           "photography-04-detail-4.webp",
           "photography-04-detail-5.webp",
           "photography-04-detail-6.webp"
-        ]
+        ],
+        "width": 1800,
+        "height": 2400
       },
-      "updated": "2026-11-05",
-      "title": { "en": "Photo 04", "ru": "Фотография 04", "hy": "Լուսանկար 04" },
+      "updated": "2026-12-17",
+      "title": {
+        "hy": "Քարե կամար",
+        "ru": "Каменная арка",
+        "en": "Stone Arch"
+      },
       "description": {
-        "en": "A photograph by Mariam, presented in the Mariam-Art portfolio.",
-        "ru": "Фотография Мариам в портфолио Mariam-Art.",
-        "hy": "Մարիամի լուսանկարը՝ Mariam-Art պորտֆոլիոյում։"
+        "en": "An arched opening frames a patch of blue sky, with sunlight and shadow falling across the stone walls.",
+        "ru": "В арочном проёме видно голубое небо, а свет и тень подчёркивают кладку на каменных стенах.",
+        "hy": "Կամարաձև բացվածքից երևում է կապույտ երկինքը, իսկ լույսն ու ստվերն ընդգծում են պատերի քարաշարը։"
+      },
+      "previousTitle": {
+        "en": "Photo 04",
+        "ru": "Фотография 04",
+        "hy": "Լուսանկար 04"
+      }
+    },
+    {
+      "slug": "bag-armenian-lettering",
+      "category": "bags",
+      "images": {
+        "main": "bag-armenian-lettering.webp",
+        "details": [
+          "bag-armenian-lettering-detail-1.webp"
+        ],
+        "width": 1000,
+        "height": 1250
+      },
+      "title": {
+        "en": "Bag with Armenian lettering",
+        "ru": "Сумка с армянской каллиграфией",
+        "hy": "Պայուսակ՝ հայերեն գեղագրությամբ"
+      },
+      "description": {
+        "en": "A black bag with white Armenian lettering and delicate ornamental details, shown in two photos.",
+        "ru": "Чёрная сумка с белой армянской каллиграфией и декоративным орнаментом. На странице два ракурса одной работы.",
+        "hy": "Սև պայուսակ՝ սպիտակ հայերեն գեղագրությամբ և նուրբ զարդանախշերով։ Երկու լուսանկարում նույն աշխատանքն է՝ տարբեր անկյուններից։"
       }
     }
   ]

@@ -2021,6 +2021,14 @@ ol {
   text-transform: uppercase;
   color: var(--text-muted);
 }
+.search__item:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -3px;
+}
+.search__empty,
+.search__item {
+  overflow-wrap: anywhere;
+}
 .search__empty {
   padding: var(--space-xl) var(--space-md);
   text-align: center;
@@ -2242,7 +2250,7 @@ body,
   filter: none;
 }
 .media--ratio-artwork {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: var(--artwork-aspect, 3 / 4);
 }
 .media .artwork-image {
   object-fit: contain;
@@ -3405,7 +3413,16 @@ body,
   }
 
   .search__foot {
+    padding: 0;
+    border: 0;
+  }
+
+  .search__foot > span:not([data-search-count]) {
     display: none;
+  }
+
+  .search__foot [data-search-count]:not(:empty) {
+    padding: 8px var(--space-md);
   }
 
   .lightbox {

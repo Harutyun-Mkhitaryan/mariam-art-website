@@ -17,9 +17,11 @@ import {
 } from "../lib/config";
 import { DICTS, localeMeta, tr } from "../lib/i18n";
 import { orgLd, websiteLd } from "../lib/seo";
-import { responsive } from "../lib/images";
 
 import "../styles/styles.css";
+import "../styles/v2.css";
+import "../styles/editorial.css";
+import "../styles/v5.css";
 import mainScript from "../scripts/main.js?url";
 import searchScript from "../scripts/search.js?url";
 import ogDark from "../images/og-dark.jpg";
@@ -32,6 +34,9 @@ interface Props {
   parts?: string[];
   extraLd?: Record<string, unknown>[];
   ogType?: string;
+  image?: string;
+  imageWidth?: number;
+  imageHeight?: number;
   noindex?: boolean;
 }
 const {
@@ -47,12 +52,11 @@ const {
 
 const meta = localeMeta(locale);
 const canonical = absolute(url(locale, ...parts));
-const ogImage = absolute(ogDark.src);
-const portrait = await responsive("about-portrait");
+const ogImage = absolute(Astro.props.image || ogDark.src);
 
 const jsonLd = [
   websiteLd(locale),
-  orgLd(locale, portrait ? absolute(portrait.src) : ogImage),
+  orgLd(locale, absolute(asset("artworks/botanical-01.webp"))),
   ...extraLd,
 ];
 
@@ -62,7 +66,8 @@ const siteJs = {
   locale,
   searchIndex: `${BASE}/assets/search/${locale}.json`,
   t: {
-    ...DICTS[locale].search,
+    v5: DICTS[locale].v5,
+    search: DICTS[locale].search,
     ...Object.fromEntries(
       ["sending", "successTitle", "successBody", "errorTitle", "errorBody", "errEmail"].map((k) => [
         k,
@@ -79,24 +84,13 @@ const siteJs = {
   },
 };
 
-/**
- * The fonts are self-hosted (public/assets/fonts, built by
- * scripts/prepare-fonts.mjs), so there is no request to fonts.googleapis.com.
- * unicode-range keeps the browser from fetching subsets the page never uses;
- * these two per locale are the ones the first screen always needs, so they are
- * preloaded rather than discovered after the stylesheet parses.
- */
-const PRELOAD: Record<string, string[]> = {
-  en: ["playfair-display-latin-wght-normal.woff2", "cormorant-garamond-latin-wght-normal.woff2"],
-  ru: [
-    "playfair-display-cyrillic-wght-normal.woff2",
-    "cormorant-garamond-cyrillic-wght-normal.woff2",
-  ],
-  hy: [
-    "noto-serif-armenian-armenian-wght-normal.woff2",
-    "noto-sans-armenian-armenian-wght-normal.woff2",
-  ],
-};
+// Preload the primary script for this page; other subsets load on demand.
+const preloadFonts =
+  locale === "hy"
+    ? ["notoserifarmenian/serif-armenian.woff2", "notosansarmenian/sans-armenian.woff2"]
+    : locale === "ru"
+      ? ["notoserif/serif-cyrillic.woff2", "notosans/sans-cyrillic.woff2"]
+      : ["notoserif/serif-latin.woff2", "notosans/sans-latin.woff2"];
 ---
 
 <!doctype html>
@@ -108,6 +102,10 @@ const PRELOAD: Record<string, string[]> = {
 >
   <head>
     <meta charset="utf-8" />
+    <link
+      rel="stylesheet"
+      href={`${BASE}/fonts/fonts.css`}
+    />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
@@ -140,12 +138,6 @@ const PRELOAD: Record<string, string[]> = {
     <meta
       name="theme-color"
       content={SEO.themeColorDark}
-    />
-    <link
-      rel="preload"
-      as="image"
-      href={asset("theme/light-leaf.webp")}
-      fetchpriority="low"
     />
     <meta
       property="og:type"
@@ -183,11 +175,11 @@ const PRELOAD: Record<string, string[]> = {
     />
     <meta
       property="og:image:width"
-      content="1200"
+      content={String(Astro.props.imageWidth ?? ogDark.width)}
     />
     <meta
       property="og:image:height"
-      content="630"
+      content={String(Astro.props.imageHeight ?? ogDark.height)}
     />
     <meta
       property="og:image:alt"
@@ -244,12 +236,12 @@ const PRELOAD: Record<string, string[]> = {
       rel="stylesheet"
       href={asset("fonts/fonts.css")}
     />
-    {PRELOAD[locale].map((f) => (
+    {preloadFonts.map((f) => (
       <link
         rel="preload"
         as="font"
         type="font/woff2"
-        href={asset("fonts/" + f)}
+        href={`${BASE}/fonts/${f}`}
         crossorigin
       />
     ))}
@@ -293,6 +285,14 @@ const PRELOAD: Record<string, string[]> = {
       <slot />
     </main>
     <Footer locale={locale} />
+    <button
+      class="back-top"
+      hidden
+      data-top
+      aria-label={tr(locale, "v5.top")}
+    >
+      ↑
+    </button>
     <SearchOverlay locale={locale} />
     <script
       src={mainScript}

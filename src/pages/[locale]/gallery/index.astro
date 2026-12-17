@@ -1,6 +1,6 @@
 ---
+import Icon from "../../../components/Icon.astro";
 import Base from "../../../layouts/Base.astro";
-import Picture from "../../../components/Picture.astro";
 import WorkCard from "../../../components/WorkCard.astro";
 
 import { url } from "../../../lib/config";
@@ -28,38 +28,22 @@ const works = itemsSorted();
     ]),
   ]}
 >
-  <section class="page-hero hero hero--short">
-    <div class="hero__media">
-      <Picture
-        slot="gallery-hero-dark"
-        sizes="100vw"
-        eager
-        ratio={false}
-      />
-    </div>
-    <div
-      class="hero__scrim"
-      aria-hidden="true"
-    ></div>
-    <span class="side-label side-label--right">{tr(locale, "home.sideLeft")}</span>
-    <div class="wrap page-hero__inner">
-      <p class="eyebrow">{tr(locale, "gallery.kicker")}</p>
-      <h1 class="h1 mt-sm">
-        {tr(locale, "gallery.heading1")} {tr(locale, "gallery.heading2")}{" "}
-        {tr(locale, "gallery.heading3")}
+  <section class="wrap gallery-v">
+    <div>
+      <h1>
+        {tr(locale, "nav.gallery")} <sup data-total>{works.length}</sup>
       </h1>
-      <p class="body-lg mt-md measure">{tr(locale, "gallery.body")}</p>
-      <p class="quote-sm mt-lg">{tr(locale, "gallery.quote")}</p>
-      <p class="label-sm muted mt-xs">{tr(locale, "gallery.quoteAuthor")}</p>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div
-        class="between gallery-toolbar"
-        style="align-items:flex-end;gap:var(--space-lg)"
-      >
+      <div class="control-bar">
+        <select
+          data-category-select
+          aria-label={tr(locale, "nav.gallery")}
+        >
+          <option value="all">{tr(locale, "gallery.filterAll")}</option>
+          {PUBLIC_CATEGORIES.map((c) => (
+            <option value={c.id}>{field(c.name, locale)}</option>
+          ))}
+          <option value="saved">{tr(locale, "v5.saved")}</option>
+        </select>
         <div
           class="filters"
           role="group"
@@ -83,9 +67,15 @@ const works = itemsSorted();
               {field(c.name, locale)}
             </button>
           ))}
+          <button
+            class="filter"
+            type="button"
+            data-filter="saved"
+          >
+            {tr(locale, "v5.saved")}
+          </button>
         </div>
-        <label class="row gap-xs gallery-sort">
-          <span class="label-sm muted">{tr(locale, "gallery.sortLabel")}</span>
+        <label class="gallery-sort">
           <select
             class="field__input"
             data-gallery-sort
@@ -97,10 +87,49 @@ const works = itemsSorted();
             <option value="title">{tr(locale, "gallery.sortTitle")}</option>
           </select>
         </label>
+        <div class="display-mode">
+          <button
+            type="button"
+            aria-label={tr(locale, "v5.grid")}
+            data-mode="grid"
+            aria-pressed="true"
+          >
+            <Icon name="grid" />
+          </button>
+          <button
+            type="button"
+            aria-label={tr(locale, "v5.show")}
+            data-mode="show"
+            aria-pressed="false"
+          >
+            <Icon name="exhibit" />
+          </button>
+        </div>
+      </div>
+      <div
+        data-exhibit
+        hidden
+      >
+        <button
+          data-step="-1"
+          aria-label={tr(locale, "artwork.previous")}
+        >
+          <Icon name="arrow-left" />
+        </button>
+        <span
+          data-position
+          aria-live="polite"
+        ></span>
+        <button
+          data-step="1"
+          aria-label={tr(locale, "artwork.next")}
+        >
+          <Icon name="arrow-right" />
+        </button>
       </div>
 
       <div
-        class="grid grid--gallery mt-xl"
+        class="v-grid"
         data-gallery
       >
         {works.map((w, i) => (
@@ -117,7 +146,12 @@ const works = itemsSorted();
         data-gallery-empty
         hidden
       >
-        <p class="body">{tr(locale, "gallery.empty")}</p>
+        <p
+          class="body"
+          data-empty-text
+        >
+          {tr(locale, "gallery.empty")}
+        </p>
         <button
           class="btn mt-md"
           type="button"
@@ -129,6 +163,7 @@ const works = itemsSorted();
       <p
         class="label-sm muted text-center mt-xl"
         data-gallery-counter
+        role="status"
       ></p>
     </div>
   </section>

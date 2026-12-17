@@ -1,0 +1,55 @@
+/* Local Noto variable subsets; ranges are defined in scripts/prepare-primary-fonts.py. */
+
+@font-face {
+  font-family: 'Mariam Serif';
+  src: url('./notoserif/serif-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-024F,U+02B0-036F,U+1D00-1DBF,U+1E00-1EFF,U+2000-20CF,U+2100-2115,U+2117-22FF,U+2C60-2C7F,U+A720-A7FF,U+AB30-AB6F,U+FB00-FB06,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Mariam Serif';
+  src: url('./notoserif/serif-cyrillic.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-052F,U+1C80-1C8F,U+2116,U+2DE0-2DFF,U+A640-A69F;
+}
+
+@font-face {
+  font-family: 'Mariam Serif';
+  src: url('./notoserifarmenian/serif-armenian.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0530-058F,U+FB13-FB17;
+}
+
+@font-face {
+  font-family: 'Mariam Sans';
+  src: url('./notosans/sans-latin.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-024F,U+02B0-036F,U+1D00-1DBF,U+1E00-1EFF,U+2000-20CF,U+2100-2115,U+2117-22FF,U+2C60-2C7F,U+A720-A7FF,U+AB30-AB6F,U+FB00-FB06,U+FEFF,U+FFFD;
+}
+
+@font-face {
+  font-family: 'Mariam Sans';
+  src: url('./notosans/sans-cyrillic.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-052F,U+1C80-1C8F,U+2116,U+2DE0-2DFF,U+A640-A69F;
+}
+
+@font-face {
+  font-family: 'Mariam Sans';
+  src: url('./notosansarmenian/sans-armenian.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0530-058F,U+FB13-FB17;
+}

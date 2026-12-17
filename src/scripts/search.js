@@ -24,25 +24,46 @@
   if (!overlay) return;
 
   var input = $("[data-search-input]", overlay);
-  var list = $("[data-search-results]", overlay);
+  var list = $("[data-search-options]", overlay);
+  var messageSlot = $("[data-search-message]", overlay);
   var closeBtn = $("[data-search-close]", overlay);
+  var count = $("[data-search-count]", overlay);
+  var background = $$("body > .skip-link, body > header, body > main, body > footer, body > [data-drawer]");
   var index = null;
   var loading = false;
   var active = -1;
   var items = [];
   var lastFocus = null;
+  var previousInert = [];
+  var previousOverflow = "";
   var debounce;
 
   /* ------------------------------------------------------------ normalising */
-  function fold(s) {
-    return (s || "")
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[̀-ͯ]/g, "") // strip Latin/Cyrillic accents
-      .replace(/[և՝՞՚՜։]/g, "") // Armenian punctuation
-      .replace(/[«»"'`’‚„]/g, "")
-      .replace(/\s+/g, " ")
-      .trim();
+  // Keep offsets when highlighting. Armenian և, եւ and եվ are searchable alike.
+  function fold(s, withOffsets) {
+    var source = String(s || "");
+    var value = "";
+    var offsets = withOffsets ? [] : null;
+    var clusters = source.matchAll(/\P{M}\p{M}*|\p{M}+/gu);
+    for (var chunk of clusters) {
+      var normalized = chunk[0]
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/\p{M}/gu, "")
+        .replace(/և/g, "եվ")
+        .replace(/[ՙ՚՛՜՝՞։«»"'`’‚„]/g, "");
+      for (var i = 0; i < normalized.length; i++) {
+        var c = normalized[i];
+        if (/\s/.test(c)) {
+          if (!value || value.endsWith(" ")) continue;
+          c = " ";
+        }
+        value += c;
+        if (offsets) offsets.push([chunk.index, chunk.index + chunk[0].length]);
+      }
+    }
+    value = value.trimEnd().replace(/եւ/g, "եվ");
+    return offsets ? { value: value, offsets: offsets } : value;
   }
 
   /* Levenshtein capped at 2 — enough for a one-letter slip, cheap to run. */
@@ -105,13 +126,15 @@
   function highlight(text, terms) {
     if (!text) return "";
     var frag = document.createDocumentFragment();
-    var folded = fold(text);
+    var mapping = fold(text, true);
+    if (typeof mapping === "string") return document.createTextNode(text);
+    var folded = mapping.value;
     var marks = [];
     terms.forEach(function (term) {
       var from = 0,
         at;
       while ((at = folded.indexOf(term, from)) > -1) {
-        marks.push([at, at + term.length]);
+        marks.push([mapping.offsets[at][0], mapping.offsets[at + term.length - 1][1]]);
         from = at + term.length;
       }
     });
@@ -142,31 +165,39 @@
 
   /* ----------------------------------------------------------------- index */
   function loadIndex() {
-    if (index || loading) return Promise.resolve(index);
-    loading = true;
-    return fetch(cfg.searchIndex, { credentials: "same-origin" })
+    if (index) return Promise.resolve(index);
+    if (loading) return loading;
+    loading = fetch(cfg.searchIndex, { credentials: "same-origin" })
       .then(function (r) {
+        if (!r.ok) throw new Error("Search index unavailable");
         return r.json();
       })
       .then(function (json) {
-        index = json.entries || [];
-        loading = false;
+        if (!Array.isArray(json.entries)) throw new Error("Invalid search index");
+        index = json.entries;
         return index;
       })
-      .catch(function () {
-        loading = false;
-        index = [];
-        return index;
-      });
+      .finally(function () { loading = false; });
+    return loading;
   }
 
   /* --------------------------------------------------------------- render */
-  function message(main, sub) {
+  function resetSelection(expanded) {
+    active = -1;
+    input.removeAttribute("aria-activedescendant");
+    input.setAttribute("aria-expanded", String(expanded));
+    list.hidden = !expanded;
+  }
+
+  function message(main, sub, retry) {
     list.innerHTML = "";
+    messageSlot.replaceChildren();
+    if (count) count.textContent = "";
     var box = document.createElement("div");
     box.className = "search__empty";
     var p = document.createElement("p");
     p.className = "body";
+    p.setAttribute("role", "status");
     p.textContent = main;
     box.appendChild(p);
     if (sub) {
@@ -175,13 +206,22 @@
       s.textContent = sub;
       box.appendChild(s);
     }
-    list.appendChild(box);
+    if (retry) {
+      var button = document.createElement("button");
+      button.className = "btn mt-sm";
+      button.type = "button";
+      button.textContent = t.retry || "Try again";
+      button.addEventListener("click", retry);
+      box.appendChild(button);
+    }
+    messageSlot.appendChild(box);
     items = [];
-    active = -1;
+    resetSelection(false);
   }
 
   function render(results, terms) {
     list.innerHTML = "";
+    messageSlot.replaceChildren();
     items = [];
     if (!results.length) return;
 
@@ -203,13 +243,20 @@
       var head = document.createElement("p");
       head.className = "search__group-title";
       head.textContent = labels[type] || type;
-      list.appendChild(head);
+      head.setAttribute("aria-hidden", "true");
+      var section = document.createElement("div");
+      section.setAttribute("role", "group");
+      section.setAttribute("aria-label", labels[type] || type);
+      section.appendChild(head);
+      list.appendChild(section);
 
       group.forEach(function (entry) {
         var a = document.createElement("a");
         a.className = "search__item";
         a.href = entry.url;
         a.setAttribute("role", "option");
+        a.id = "site-search-option-" + items.length;
+        a.setAttribute("aria-selected", "false");
 
         if (entry.image) {
           var img = document.createElement("img");
@@ -234,11 +281,11 @@
           box.appendChild(sub);
         }
         a.appendChild(box);
-        list.appendChild(a);
+        section.appendChild(a);
         items.push(a);
       });
     });
-    active = -1;
+    resetSelection(true);
   }
 
   function run(query) {
@@ -256,6 +303,7 @@
     }
 
     loadIndex().then(function (entries) {
+      if (overlay.getAttribute("data-open") !== "true" || query !== input.value) return;
       var scored = [];
       entries.forEach(function (e) {
         var s = scoreEntry(e, terms);
@@ -275,50 +323,76 @@
         return;
       }
       render(results, terms);
-      var count = $("[data-search-count]", overlay);
       if (count) {
         count.textContent =
           results.length === 1
             ? t.resultsOne || "1 result"
             : (t.resultsMany || "{n} results").replace("{n}", results.length);
       }
+    }).catch(function () {
+      if (overlay.getAttribute("data-open") !== "true" || query !== input.value) return;
+      message(t.unavailable || "Search is unavailable right now.", "", function () {
+        input.focus();
+        run(input.value);
+      });
     });
   }
 
   /* ---------------------------------------------------------------- open */
-  function open(seed) {
-    lastFocus = document.activeElement;
+  function open(seed, trigger) {
+    if (overlay.getAttribute("data-open") === "true") return;
+    lastFocus = trigger || document.activeElement;
+    previousOverflow = document.body.style.overflow;
+    previousInert = background.map(function (el) { return el.inert; });
     overlay.setAttribute("data-open", "true");
     overlay.setAttribute("aria-hidden", "false");
+    overlay.inert = false;
     document.body.style.overflow = "hidden";
-    loadIndex();
     if (typeof seed === "string") input.value = seed;
-    input.focus();
+    input.focus({ preventScroll: true });
     input.select();
+    background.forEach(function (el) { el.inert = true; });
     if (input.value) run(input.value);
     else message(t.start || "Start typing to search.");
   }
 
   function close() {
+    if (overlay.getAttribute("data-open") !== "true") return;
+    clearTimeout(debounce);
     overlay.setAttribute("data-open", "false");
+    resetSelection(false);
+    // Restore the exact prior state, including an open drawer's scroll lock.
+    document.body.style.overflow = previousOverflow;
+    background.forEach(function (el, i) { el.inert = previousInert[i]; });
+    var fallback = $$("header [data-search-open]").find(function (el) {
+      return !el.closest("[inert]") && el.getClientRects().length > 0;
+    });
+    var target = lastFocus && lastFocus !== document.body && lastFocus.isConnected && lastFocus.getClientRects().length
+      ? lastFocus
+      : fallback;
+    if (target) target.focus({ preventScroll: true });
+    overlay.inert = true;
     overlay.setAttribute("aria-hidden", "true");
-    document.body.style.overflow = "";
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
   function move(step) {
     if (!items.length) return;
-    if (active > -1) items[active].removeAttribute("data-active");
-    active = (active + step + items.length) % items.length;
+    if (active > -1) {
+      items[active].removeAttribute("data-active");
+      items[active].setAttribute("aria-selected", "false");
+    }
+    active = active < 0 && step < 0 ? items.length - 1 : (active + step + items.length) % items.length;
     var el = items[active];
     el.setAttribute("data-active", "true");
+    el.setAttribute("aria-selected", "true");
+    input.setAttribute("aria-activedescendant", el.id);
     el.scrollIntoView({ block: "nearest" });
   }
 
   $$("[data-search-open]").forEach(function (b) {
     b.addEventListener("click", function (e) {
       e.preventDefault();
-      open();
+      open(undefined, b);
     });
   });
   if (closeBtn) closeBtn.addEventListener("click", close);
@@ -326,15 +400,29 @@
     if (e.target === overlay) close();
   });
 
+  list.addEventListener("click", function (e) {
+    if (e.target.closest("a.search__item")) close();
+  });
+
   input.addEventListener("input", function () {
     clearTimeout(debounce);
+    // Prevent Enter from opening a selection from the previous query.
+    items = [];
+    resetSelection(false);
+    messageSlot.replaceChildren();
+    if (count) count.textContent = "";
     var v = input.value;
+    if (index || !v.trim()) {
+      run(v);
+      return;
+    }
     debounce = setTimeout(function () {
       run(v);
     }, 110);
   });
 
   input.addEventListener("keydown", function (e) {
+    if (e.isComposing) return;
     if (e.key === "ArrowDown") {
       e.preventDefault();
       move(1);
@@ -351,9 +439,11 @@
     var isOpen = overlay.getAttribute("data-open") === "true";
     if (isOpen && e.key === "Escape") {
       e.preventDefault();
+      e.stopPropagation();
       close();
       return;
     }
+    if ($('[data-lightbox][data-open="true"]')) return;
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       isOpen ? close() : open();
@@ -365,13 +455,13 @@
       e.preventDefault();
       open("");
     }
-  });
+  }, true);
 
   /* keep focus inside the overlay while it is open */
   overlay.addEventListener("keydown", function (e) {
     if (e.key !== "Tab") return;
     var focusables = $$("a[href], button, input", overlay).filter(function (el) {
-      return el.offsetParent !== null;
+      return el.getClientRects().length > 0;
     });
     if (!focusables.length) return;
     var first = focusables[0],

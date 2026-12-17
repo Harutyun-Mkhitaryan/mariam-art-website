@@ -10,7 +10,7 @@
     "_domain_note": "Временный адрес Cloudflare Pages. После покупки домена впишите сюда https://mariam-art.com — canonical, hreflang, sitemap и OG обновятся во всех страницах при следующей сборке.",
     "basePath": "",
     "_basePath_note": "Для GitHub Pages в подпапке укажите /имя-репозитория (например /mariam-art). Для Cloudflare Pages и своего домена оставьте пустым.",
-    "defaultLocale": "en",
+    "defaultLocale": "hy",
     "locales": ["hy", "ru", "en"],
     "themeDefault": "system"
   },

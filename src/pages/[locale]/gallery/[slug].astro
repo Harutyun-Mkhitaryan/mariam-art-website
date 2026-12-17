@@ -4,7 +4,7 @@ import Icon from "../../../components/Icon.astro";
 import Placeholder from "../../../components/Placeholder.astro";
 import WorkCard from "../../../components/WorkCard.astro";
 
-import { LOCALES, SITE, artworkUrl, asset, url } from "../../../lib/config";
+import { CONTACT, LOCALES, SITE, artworkUrl, asset, url } from "../../../lib/config";
 import { field, tr } from "../../../lib/i18n";
 import { category, itemsSorted, related, type Artwork } from "../../../lib/artworks";
 import { artworkLd, breadcrumbLd } from "../../../lib/seo";
@@ -48,17 +48,25 @@ const availabilityKey =
       : "sold";
 
 const subject = tr(locale, "artwork.inquirySubject", { title });
-const inquire = `${url(locale, "contact")}?subject=${subject}#contact-form`;
+const inquire = `${url(locale, "contact")}?subject=${encodeURIComponent(subject)}#contact-form`;
 
-const seoTitle = `${title} — ${field(cat.name, locale)} | ${SITE.name}`;
-const seoDesc = desc.length > 158 ? desc.slice(0, 157) + "…" : desc;
+const fullSeoTitle = `${title} — ${field(cat.name, locale)} | ${SITE.name}`;
+const seoTitle = fullSeoTitle.length <= 65 ? fullSeoTitle : `${title} | ${SITE.name}`;
+const summary = `${title} — ${field(cat.name, locale)}${locale === "hy" ? "։" : "."} ${desc} · ${SITE.name}`;
+const seoDesc = summary.length <= 175 ? summary : desc.length <= 175 ? desc : desc.slice(0, 171) + "…";
 const shareUrl = absolute(artworkUrl(locale, item.slug));
+const whatsappNumber = CONTACT.whatsapp.replace(/\D/g, "");
+const whatsappText = [tr(locale, "artwork.whatsappInquiry", { title }), shareUrl].join("\n");
+const whatsapp = /^[1-9][0-9]{6,14}$/.test(whatsappNumber)
+  ? `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`
+  : "";
 const encodedShareUrl = encodeURIComponent(shareUrl);
 const encodedShareTitle = encodeURIComponent(seoTitle);
 
 const main = item.images?.main;
 const zoomSrc = main ? asset("artworks/" + main) : "";
 const details = item.images?.details ?? [];
+const { width: imageWidth = 1200, height: imageHeight = 1600 } = item.images ?? {};
 const pad = (n: number) => String(n).padStart(2, "0");
 ---
 
@@ -68,9 +76,12 @@ const pad = (n: number) => String(n).padStart(2, "0");
   title={seoTitle}
   description={seoDesc}
   parts={["gallery", item.slug]}
+  image={zoomSrc || undefined}
+  imageWidth={imageWidth}
+  imageHeight={imageHeight}
   ogType="article"
   extraLd={[
-    artworkLd(locale, item, absolute(ogDark.src)),
+    artworkLd(locale, item, absolute(zoomSrc || ogDark.src)),
     breadcrumbLd([
       [tr(locale, "nav.home"), url(locale)],
       [tr(locale, "nav.gallery"), url(locale, "gallery")],
@@ -83,31 +94,23 @@ const pad = (n: number) => String(n).padStart(2, "0");
     style="padding-top:calc(var(--header-h) + var(--space-xl))"
   >
     <div class="wrap">
-      <div class="between">
-        <nav
-          class="crumbs"
-          aria-label="Breadcrumb"
-        >
-          <a href={url(locale)}>{tr(locale, "nav.home")}</a>
-          <span aria-hidden="true">&rsaquo;</span>
-          <a href={url(locale, "gallery")}>{tr(locale, "nav.gallery")}</a>
-          <span aria-hidden="true">&rsaquo;</span>
-          <span aria-current="page">{title}</span>
-        </nav>
-        <p class="label muted">{tr(locale, "artwork.cornerNote")}</p>
-      </div>
-
+      <a
+        data-back-gallery
+        class="crumb-v"
+        href={url(locale, "gallery")}
+      >
+        <Icon name="arrow-left" /> {tr(locale, "nav.gallery")}
+      </a>
       <div class="artwork mt-xl">
         <div>
+          <a
+            class="fine"
+            href={url(locale, "gallery") + "?c=" + cat.id}
+          >
+            {field(cat.name, locale)}
+          </a>
           <h1 class="h1">{title}</h1>
-          <hr class="rule rule--gold rule--short mt-md" />
-          <dl class="meta-table mt-lg">
-            <div class="meta-row">
-              <dt class="meta-row__k">{tr(locale, "artwork.category")}</dt>
-              <dd class="meta-row__v">
-                <a href={`${url(locale, "gallery")}?c=${cat.id}`}>{field(cat.name, locale)}</a>
-              </dd>
-            </div>
+          <dl class="meta-table">
             {item.medium && (
               <div class="meta-row">
                 <dt class="meta-row__k">{tr(locale, "artwork.medium")}</dt>
@@ -146,13 +149,44 @@ const pad = (n: number) => String(n).padStart(2, "0");
             class="row gap-lg mt-xl"
             style="flex-wrap:wrap"
           >
-            <a
-              class="btn"
-              href={inquire}
+            {whatsapp ? (
+              <>
+                <a
+                  class="btn btn--filled artwork-inquiry"
+                  data-artwork-whatsapp
+                  href={whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <Icon name="whatsapp" />
+                  <span>{tr(locale, "artwork.inquire")}</span>
+                </a>
+                <a
+                  class="link"
+                  data-artwork-inquiry-form
+                  href={inquire}
+                >
+                  {tr(locale, "artwork.inquireForm")}
+                </a>
+              </>
+            ) : (
+              <a
+                class="btn btn--filled"
+                data-artwork-inquiry-form
+                href={inquire}
+              >
+                <span>{tr(locale, "artwork.inquire")}</span>
+                <Icon name="arrow-right" />
+              </a>
+            )}
+            <button
+              class="save-work"
+              data-save={item.slug}
+              aria-label={tr(locale, "v5.save")}
+              aria-pressed="false"
             >
-              <span>{tr(locale, "artwork.inquire")}</span>
-              <Icon name="arrow-right" />
-            </a>
+              <Icon name="heart" />
+            </button>
             <div
               class="share-control"
               data-share-control
@@ -231,7 +265,7 @@ const pad = (n: number) => String(n).padStart(2, "0");
         <div>
           <div
             class="media media--ratio-artwork"
-            style="position:relative"
+            style={`position:relative;--artwork-aspect:${imageWidth} / ${imageHeight}`}
           >
             {zoomSrc ? (
               <img
@@ -239,8 +273,8 @@ const pad = (n: number) => String(n).padStart(2, "0");
                 data-main-shot
                 src={zoomSrc}
                 alt={title}
-                width="1200"
-                height="1600"
+                width={imageWidth}
+                height={imageHeight}
                 fetchpriority="high"
               />
             ) : (
@@ -265,18 +299,35 @@ const pad = (n: number) => String(n).padStart(2, "0");
           </div>
           {details.length > 0 && (
             <div class="thumbs mt-sm">
+              <button
+                class="thumb"
+                type="button"
+                data-thumb={zoomSrc}
+                aria-current="true"
+                aria-label={title}
+              >
+                <img
+                  src={zoomSrc}
+                  alt={title}
+                  width={imageWidth}
+                  height={imageHeight}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </button>
               {details.map((d, i) => (
                 <button
                   class="thumb"
                   type="button"
                   data-thumb={asset("artworks/" + d)}
-                  aria-current={i === 0 ? "true" : "false"}
+                  aria-current="false"
+                  aria-label={`${title} — ${i + 2}`}
                 >
                   <img
                     src={asset("artworks/" + d)}
-                    alt={`${title} — ${i + 1}`}
-                    width="1200"
-                    height="1600"
+                    alt={`${title} — ${i + 2}`}
+                    width={imageWidth}
+                    height={imageHeight}
                     loading="lazy"
                     decoding="async"
                   />
@@ -348,8 +399,8 @@ const pad = (n: number) => String(n).padStart(2, "0");
           <Icon name="arrow-right" />
         </a>
       </div>
-      <div class="grid grid--related mt-lg">
-        {related(item).map((r, i) => (
+      <div class="v-grid">
+        {related(item, 4).map((r, i) => (
           <WorkCard
             item={r}
             locale={locale}
@@ -360,3 +411,11 @@ const pad = (n: number) => String(n).padStart(2, "0");
     </div>
   </section>
 </Base>
+
+<style>
+  .artwork-inquiry {
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+  }
+</style>

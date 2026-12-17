@@ -37,32 +37,29 @@ const channels = (
     simpleLd("ContactPage", locale, "contact"),
   ]}
 >
-  <section class="page-hero hero hero--short">
-    <div class="hero__media">
-      <Picture
-        slot="contact-hero-dark"
-        sizes="100vw"
-        eager
-        ratio={false}
-      />
-    </div>
-    <div
-      class="hero__scrim"
-      aria-hidden="true"
-    ></div>
-    <span class="side-label side-label--right">{tr(locale, "home.sideRight")}</span>
-    <div class="wrap page-hero__inner split">
+  <section class="wrap write-us">
+    <div class="split">
       <div>
-        <p class="eyebrow">{tr(locale, "contact.eyebrow")}</p>
-        <h1 class="h1 mt-sm">
-          {tr(locale, "contact.heading1")}
-          <br />
-          {tr(locale, "contact.heading2")}
-          <br />
-          {tr(locale, "contact.heading3")}
-        </h1>
-        <p class="body mt-lg measure-sm">{tr(locale, "contact.body")}</p>
-        <p class="script mt-lg">{tr(locale, "contact.script")}</p>
+        <p class="fine">{tr(locale, "nav.contact")}</p>
+        <h1>{tr(locale, "v5.write")}</h1>
+        <p class="body">{tr(locale, "contact.body")}</p>
+        <Picture
+          slot="studio-3"
+          sizes="(max-width:760px) 95vw, 45vw"
+          eager
+          ratio={false}
+        />
+        {SOCIAL.whatsapp && (
+          <a
+            class="contact-direct"
+            href={SOCIAL.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Icon name="whatsapp" /> {tr(locale, "contact.whatsappAction")}{" "}
+            <Icon name="arrow-right" />
+          </a>
+        )}
       </div>
 
       <form
@@ -91,6 +88,7 @@ const channels = (
           type="checkbox"
           name="botcheck"
           class="form__honey"
+          hidden
           tabindex="-1"
           autocomplete="off"
         />
@@ -234,7 +232,10 @@ const channels = (
               <span class="body">{CONTACT.phone}</span>
             </span>
           </a>
-          <div class="contact-item" hidden>
+          <div
+            class="contact-item"
+            hidden
+          >
             <Icon name="pin" />
             <span>
               <span
@@ -249,7 +250,10 @@ const channels = (
               <span class="caption">{CONTACT.addressNote}</span>
             </span>
           </div>
-          <div class="contact-item" hidden>
+          <div
+            class="contact-item"
+            hidden
+          >
             <Icon name="clock" />
             <span>
               <span
@@ -343,10 +347,13 @@ const channels = (
       </div>
       <div class="faq mt-lg">
         {faq.map((q) => (
-          <div class="faq__item">
-            <h3 class="faq__q">{q.q}</h3>
+          <details class="faq__item">
+            <summary class="faq__q">
+              {q.q}
+              <Icon name="chevron-down" />
+            </summary>
             <p class="body-sm">{q.a}</p>
-          </div>
+          </details>
         ))}
       </div>
     </div>

@@ -10,7 +10,7 @@ import {
   asset,
   url,
 } from "../lib/config";
-import { ITEMS, type Artwork } from "../lib/artworks";
+import { ITEMS, PUBLIC_CATEGORIES, itemsSorted, type Artwork } from "../lib/artworks";
 import { responsive } from "../lib/images";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -32,28 +32,34 @@ function artworkPhotos(item: Artwork): string[] {
 /** Photographs shown on each page type, for the image sitemap.
  *  Only images the page actually renders belong here. */
 async function pageImages(key: string): Promise<string[]> {
-  const slots =
-    key === "home"
-      ? ["hero-dark", "about-portrait", "banner-dark"]
-      : key === "gallery"
-        ? ["gallery-hero-dark"]
-        : key === "about"
-          ? [
-              "about-hero-dark",
-              "banner-dark",
-              "process-1",
-              "process-2",
-              "process-3",
-              "process-4",
-              "studio-1",
-              "studio-2",
-              "studio-3",
-            ]
-          : ["contact-hero-dark"];
-
-  const out = (await Promise.all(slots.map(slotUrl))).filter(Boolean) as string[];
-  if (key === "gallery") for (const a of ITEMS) out.push(...artworkPhotos(a));
-  return out;
+  const works = itemsSorted();
+  const out: string[] = [];
+  if (key === "home") {
+    const covers = PUBLIC_CATEGORIES.map((c) =>
+      works.find((w) => w.category === c.id && w.images?.main),
+    );
+    const highlights = works.slice(0, 4);
+    for (const a of [...highlights, ...covers]) {
+      if (a?.images?.main) out.push(absolute(asset("artworks/" + a.images.main)));
+    }
+  } else if (key === "gallery") {
+    for (const a of works) out.push(...artworkPhotos(a));
+  } else if (key === "about") {
+    for (const a of works.filter((w) => w.images?.main).slice(0, 4))
+      out.push(absolute(asset("artworks/" + a.images!.main)));
+    const banner = await slotUrl("banner-dark");
+    if (banner) out.push(banner);
+  }
+  const slots: Record<string, string[]> = {
+    home: ["process-3", "process-4"],
+    about: ["process-4"],
+    contact: ["studio-3"],
+  };
+  for (const name of slots[key] ?? []) {
+    const image = await slotUrl(name);
+    if (image) out.push(image);
+  }
+  return Array.from(new Set(out));
 }
 
 /** An artwork's own `updated` date when it has one, else the build date. */

@@ -21,6 +21,7 @@ for (const [path, mod] of Object.entries(modules)) {
 
 /** Widths served per slot — the same ladder as the plain-HTML variant. */
 const WIDTHS: Record<string, number[]> = {
+  "process-3": [1600, 1100, 720, 480],
   "hero-dark": [1920, 1280, 800],
   "hero-light": [1920, 1280, 800],
   "gallery-hero-dark": [1920, 1280, 800],
